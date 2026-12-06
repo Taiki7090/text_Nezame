@@ -74,7 +74,10 @@
 
 テキストデータは、[クリエイティブ・コモンズ 表示-継承 4.0 国際（CC BY-SA 4.0）](https://creativecommons.org/licenses/by-sa/4.0/)ライセンスで提供します。
 
-[![CC BY-SA 4.0](https://licensebuttons.net/l/by-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![CC BY-SA 4.0][cc-by-sa-image]][cc-by-sa]
+
+[cc-by-sa]: https://creativecommons.org/licenses/by-sa/4.0/
+[cc-by-sa-image]: https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg
 
 このデータを利用した研究成果等を発表する際には、必ず下記の情報を明記してください。（引用の形式およびアクセス年月日は適宜変更してください）
 
