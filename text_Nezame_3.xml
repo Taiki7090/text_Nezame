@@ -22,13 +22,13 @@
           <msIdentifier>
             <country>日本</country>
             <settlement>長崎県</settlement>
-            <institution>島原図書館</institution>
+            <institution>島原市教育委員会</institution>
             <repository ref="https://www.city.shimabara.lg.jp/rekishi/page2646.html">肥前島原松平文庫</repository>
             <collection>肥前島原松平文庫</collection>
             <idno>111-5</idno>
-            <altIdentifier><idno type="著作URL">https://kokusho.nijl.ac.jp/work/529691</idno></altIdentifier>
-            <altIdentifier><idno type="著作ID">529691</idno></altIdentifier>
-            <altIdentifier><idno type="書誌ID">100182380</idno></altIdentifier>
+            <altIdentifier><idno type="workURL">https://kokusho.nijl.ac.jp/work/529691</idno></altIdentifier>
+            <altIdentifier><idno type="workID">529691</idno></altIdentifier>
+            <altIdentifier><idno type="BID">100182380</idno></altIdentifier>
             <altIdentifier><idno type="URI">https://kokusho.nijl.ac.jp/biblio/100182380/</idno></altIdentifier>
             <altIdentifier><idno type="DOI">https://doi.org/10.20730/100182380</idno></altIdentifier>
           </msIdentifier>
