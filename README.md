@@ -82,7 +82,7 @@
 このデータを利用した研究成果等を発表する際には、必ず下記の情報を明記してください。（引用の形式およびアクセス年月日は適宜変更してください）
 
 ```txt
-前田みどり・野田太暉・陣野英則（2026）「『夜の寝覚』テキストデータ」（https://github.com/Taiki7090/text_Nezame）（20YY年MM月DD日確認）
+前田みどり・野田太暉・陣野英則（2026）「『夜の寝覚』翻刻・校訂テキストデータ」（https://github.com/Taiki7090/text_Nezame）（20YY年MM月DD日確認）
 ```
 
 データ内で参照している底本画像の利用については、[所蔵機関](https://www.city.shimabara.lg.jp/rekishi/page2646.html)および[国書データベース](https://kokusho.nijl.ac.jp/page/terms.html)（国文学研究資料館）のルールに従うものとします。
