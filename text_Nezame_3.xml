@@ -1,0 +1,848 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>夜の寝覚</title>
+        <title type="sub">巻三</title>
+        <author>菅原孝標女（伝）</author>
+        <respStmt><resp>翻刻・校訂</resp><name>前田みどり</name></respStmt>
+        <respStmt><resp>TEIエンコーディング</resp><name>野田太暉</name></respStmt>
+        <respStmt><resp>協力</resp><name>陣野英則</name></respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher></publisher>
+        <date>2026-12-01</date>
+        <availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">https://creativecommons.org/licenses/by-sa/4.0/</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl><author>菅原孝標女（伝）</author><title>夜寝覚</title></bibl>
+        <msDesc>
+          <msIdentifier>
+            <country>日本</country>
+            <settlement>長崎県</settlement>
+            <institution>島原図書館</institution>
+            <repository ref="https://www.city.shimabara.lg.jp/rekishi/page2646.html">肥前島原松平文庫</repository>
+            <collection>肥前島原松平文庫</collection>
+            <idno>111-5</idno>
+            <altIdentifier><idno type="著作URL">https://kokusho.nijl.ac.jp/work/529691</idno></altIdentifier>
+            <altIdentifier><idno type="著作ID">529691</idno></altIdentifier>
+            <altIdentifier><idno type="書誌ID">100182380</idno></altIdentifier>
+            <altIdentifier><idno type="URI">https://kokusho.nijl.ac.jp/biblio/100182380/</idno></altIdentifier>
+            <altIdentifier><idno type="DOI">https://doi.org/10.20730/100182380</idno></altIdentifier>
+          </msIdentifier>
+          <msContents>
+            <summary>現存する伝本全7種のうち、五巻本系統（竹柏園本〈天理図書館蔵〉、実践女子大学本、狩野文庫本〈東北大学附属図書館蔵〉、静嘉堂文庫本、国会図書館本）の祖本であると考えられ、三巻本系統の前田家本（尊経閣文庫蔵）と並んで、本文研究上極めて重要な資料に位置付けられる。『新編日本古典文学全集』の底本。『夜の寝覚』は平安時代後期成立の作り物語。作者は伝菅原孝標女。いずれの伝本も中間と末尾に大きな欠巻を持つ。</summary>
+            <textLang mainLang="ja">日本語</textLang>
+            <msItem>
+              <title>夜寝覚</title>
+              <title type="cover">夜寝覚</title>
+              <title type="caption">寝覚（扉）</title>
+              <title type="uniform">夜の寝覚</title>
+              <title type="other">夜半の寝覚</title>
+              <colophon>なし</colophon>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc form="codex">
+              <supportDesc material="paper">
+                <support>楮紙</support>
+                <extent>5冊<dimensions type="leaf" unit="cm"><height>27.2</height><width>20.2</width></dimensions></extent>
+                <collation>完本</collation>
+                <condition>状態良</condition>
+              </supportDesc>
+              <layoutDesc>
+                <layout>毎半丁12行</layout>
+              </layoutDesc>
+            </objectDesc>
+            <handDesc>
+              <handNote scope="major">
+                <p>不明</p>
+              </handNote>
+            </handDesc>
+            <additions>
+              <p>朱筆なし</p>
+              <p>傍記あり</p>
+              <p>漢字平仮名交じり</p>
+            </additions>
+            <bindingDesc>
+              <binding>
+                <p>袋綴</p>
+                <decoNote type="color">藍色</decoNote>
+                <decoNote type="pattern">雷文襷地に蓮華</decoNote>
+              </binding>
+            </bindingDesc>
+            <sealDesc>
+              <p><!--（確認中...）--></p>
+            </sealDesc>
+          </physDesc>
+          <history>
+            <provenance>
+              <p>松平忠房（島原藩主）旧蔵</p>
+            </provenance>
+          </history>
+        </msDesc>
+        <listWit>
+          <witness xml:id="前">前田家本（尊経閣文庫蔵）</witness>
+          <witness xml:id="国">国会図書館本（国立国会図書館蔵）</witness>
+          <witness xml:id="実イ">実践女子大学本異本注記（書き入れ）</witness>
+          <witness xml:id="狩">狩野文庫本（東北大学附属図書館蔵）</witness>
+          <witness xml:id="実">実践女子大学黒川文庫本（実践女子大学図書館蔵）</witness>
+          <witness xml:id="国イ">国会図書館本異本注記（書き入れ）</witness>
+          <witness xml:id="竹">竹柏園本（天理図書館蔵）</witness>
+          <witness xml:id="静">静嘉堂文庫本（静嘉堂文庫蔵）</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>このデータは、島原市教育委員会所蔵『夜寝覚』（函号111-5、以下「肥前島原松平文庫本」）をもとにした翻刻および校訂本文を、デジタル時代における古典文学研究・教育の基礎資料として広く活用されることを目指して、TEI P5ガイドラインに準拠して作成するものである。</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>
+          <list>
+            <item>1. 〈公開範囲〉このデータは肥前島原松平文庫本・巻一の22丁裏～32丁裏を対象とした。</item>
+            <item>2. 〈データの構成〉このデータは、底本の画像の対応情報（<gi>facsimile</gi>要素）と校訂本文（<gi>text</gi>要素）および底本の翻刻（<gi>sourceDoc</gi>要素）の3つの要素に分けた。</item>
+            <item>3. 〈丁移り・改行の符号化〉半丁ごとに、校訂本文では<gi>pb</gi>要素、翻刻本文では<gi>surface</gi>要素の @n 属性で丁数および表裏（オ／ウ）の別を示した。改行は翻刻本文に限って、1行ごとに<gi>line</gi>要素で示し、@n 属性で行数の連番を振った。</item>
+            <item>4. 〈本文の校訂と符号化〉底本の表記のままで解釈不能な箇所は、<gi>choice</gi>要素下に底本の表記を<gi>sic</gi>要素で示し、訂正内容を<gi>corr</gi>要素で示した。訂正の種別は<gi>corr</gi>要素の @type 属性、参照した伝本を @source 属性で示した。参照した伝本や記号については <gi>listWit</gi>を参照。なお、校訂の際には、高村元継『校本夜の寝覚』（一九八六年、明治書院）を参考にした。</item>
+            <item>5. 〈校訂本文の表記〉校訂本文について、仮名は歴史的仮名遣いに改め、語の清濁を示す濁点を付した。漢字は現在の通用字体を使用し、送り仮名は通行の表記を採用した。踊り字（ゝ・〻・〳〵）は、開いて前の文字を繰り返して表記するか、「々」に改めた。また、適宜、底本の漢字を仮名に、仮名を漢字に改めた箇所がある。</item>
+            <item>6. 〈振り仮名と符号化〉5. の方針に基づき、漢字に改めたものについては、底本の仮名を歴史的仮名遣いに改めたうえで振り仮名で残した。また、底本の漢字表記をそのまま採用した場合にも、必要に応じてその読みを（ ）に入れて付した。振り仮名は、<gi>ruby</gi>要素内に対象の文字列を<gi>rb</gi>で指定し、振り仮名を<gi>rt</gi>要素で示した。</item>
+            <item>7. 〈句読点と符号化〉校訂本文については、内容に即して句読点を施す。また、文境界を示すタグとして1文の範囲を<gi>s</gi>要素で示した。</item>
+            <item>8. 〈引用（会話文・内話等）の符号化〉会話文および内話（心内文）の範囲は<gi>said</gi>要素で符号化し、@aloud 属性で会話文と内話の別を分け、@who 属性で話者を示した。会話文中の引用は<gi>q</gi>要素で示した。なお、内話と地の文の判別は、穐田定樹「源氏物語の内話」（初出一九六九年、今西祐一郎・室伏信助：監修、上原作和・陣野英則：編集『テーマで読む源氏物語論２　本文史学の展開／言葉をめぐる精査』〈二〇〇八年、勉誠出版〉に採録）の第四節第一項を参考に、「〔Ⅱ〕連用形（……）によって地に続く」もののうち、一定の分量を有するものと、「〔Ⅲ〕構文上独立して、地の叙述にかからない」ものに限って行った。</item>
+            <item>9. 〈注記と符号化〉校訂本文中に<gi>note</gi>要素で注記した箇所がある。注記は、省略された主語や目的語などの補足を主とし、本文の正確な理解に役立つようにつとめた。</item>
+            <item>10. 〈登場人物の符号化〉校訂本文中、特定の登場人物を指し示す語に対しては<gi>persName</gi>要素を付して @corresp 属性に登場人物の統一名称をあてた。登場人物と物語内での呼称の一覧は<gi>listPerson</gi>で確認できる。</item>
+            <item>11. 〈IIIFデータとの連携〉底本の画像がIIIFに準拠したデータで公開されているため、Manifestとテキストデータの対応付けを行った。IIIF Manifestとテキストデータの対応づけについては、まず、Manifest URIが<gi>facsimile</gi>要素に、Canvas URIが<gi>surface</gi>要素に、フルサイズ画像のIIIF Image API URIが<gi>graphic</gi>要素に対応するよう、各要素の属性値にURIを入力した。そのうえで、テキストの位置と画像のコマ・座標の対応については、<gi>zone</gi>要素に@xml:id属性を付与し、その値を<gi>line</gi>要素の@facs属性で参照させることにより、各画像コマ中のテキストの行と<gi>line</gi>要素が対応づけられるようにした。</item>
+            <item>12. 〈謝辞〉このデータの作成・公開にあたり、資料の翻刻および掲載をご快諾いただいた島原市教育委員会に感謝の意を表する。また、このデータの作成・公開は、JSPS科研費 JP25KJ2145 の助成を受けたものである。</item>
+          </list>
+        </p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="大皇の宮">
+            <persName>大皇の宮</persName>
+            <persName type="appellation">宮</persName>
+            <persName type="appellation">かかる人</persName>
+          </person>
+          <person xml:id="男君">
+            <persName>男君</persName>
+            <persName type="appellation">内のおとど</persName>
+            <persName type="appellation">ひたふるなる人</persName>
+            <persName type="appellation">かの人</persName>
+          </person>
+          <person xml:id="女君">
+            <persName>女君</persName>
+            <persName type="appellation">人</persName>
+            <persName type="appellation">これ</persName>
+            <persName type="appellation">女</persName>
+          </person>
+          <person xml:id="帝">
+            <persName>帝</persName>
+          </person>
+          <person xml:id="故関白">
+            <persName>故関白</persName>
+            <persName type="appellation">故おとど</persName>
+            <persName type="appellation">おとど</persName>
+            <persName type="appellation">亡き御影</persName>
+          </person>
+          <person xml:id="故関白娘姉妹">
+            <persName>故関白娘姉妹</persName>
+            <persName type="appellation">娘ども</persName>
+          </person>
+          <person xml:id="大皇宮">
+            <persName>大皇宮</persName>
+            <persName type="appellation">宮</persName>
+          </person>
+          <person xml:id="女一宮">
+            <persName>女一宮</persName>
+            <persName type="appellation">やむごとなき基</persName>
+          </person>
+          <person xml:id="宣旨の君">
+            <persName>宣旨の君</persName>
+          </person>
+          <person xml:id="宮中将">
+            <persName>宮中将</persName>
+            <persName type="appellation">源宰相中将</persName>
+          </person>
+          <person xml:id="女君父">
+            <persName>女君父</persName>
+            <persName type="appellation">入道のおとど</persName>
+          </person>
+          <person xml:id="督の君">
+            <persName>督の君</persName>
+            <persName type="appellation">人</persName>
+            <persName type="appellation">内侍の督</persName>
+          </person>
+          <person xml:id="兵衛の内侍">
+            <persName>兵衛の内侍</persName>
+          </person>
+          <person xml:id="大皇の宮方">
+            <persName>大皇の宮方</persName>
+            <persName type="appellation">かの御方ざま</persName>
+          </person>
+          <person xml:id="藤典侍">
+            <persName>藤典侍</persName>
+            <persName type="appellation">典侍</persName>
+          </person>
+        </listPerson>
+      </particDesc>
+    </profileDesc>
+  </teiHeader>
+  <facsimile sameAs="https://kokusho.nijl.ac.jp/biblio/100182380/manifest">
+    <surface xml:id="S1_024" sameAs="https://kokusho.nijl.ac.jp/biblio/100182380/canvas/26">
+      <graphic url="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0025.tif/full/full/0/default.jpg" sameAs="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0025.tif" width="6688px" height="4677px" />
+      <zone xml:id="L1_024_00" ulx="5626" uly="982" lrx="5817" lry="4001" />
+      <zone xml:id="L1_024_01" ulx="5426" uly="993" lrx="5604" lry="4004" />
+      <zone xml:id="L1_024_02" ulx="5209" uly="997" lrx="5407" lry="4007" />
+      <zone xml:id="L1_024_03" ulx="5024" uly="1027" lrx="5203" lry="3986" />
+      <zone xml:id="L1_024_04" ulx="4823" uly="1002" lrx="5008" lry="4002" />
+      <zone xml:id="L1_024_05" ulx="4628" uly="1028" lrx="4815" lry="3990" />
+      <zone xml:id="L1_024_06" ulx="4438" uly="1007" lrx="4616" lry="4005" />
+      <zone xml:id="L1_024_07" ulx="4265" uly="1005" lrx="4446" lry="4012" />
+      <zone xml:id="L1_024_08" ulx="4050" uly="1003" lrx="4255" lry="4020" />
+      <zone xml:id="L1_024_09" ulx="3850" uly="1034" lrx="4053" lry="4003" />
+      <zone xml:id="L1_024_10" ulx="3666" uly="1045" lrx="3853" lry="3997" />
+      <zone xml:id="L1_024_11" ulx="3469" uly="1015" lrx="3655" lry="4048" />
+      <zone xml:id="L1_024_12" ulx="2929" uly="1040" lrx="3113" lry="4068" />
+      <zone xml:id="L1_024_13" ulx="2747" uly="1040" lrx="2935" lry="4069" />
+      <zone xml:id="L1_024_14" ulx="2554" uly="1042" lrx="2731" lry="4070" />
+      <zone xml:id="L1_024_15" ulx="2346" uly="1044" lrx="2532" lry="4070" />
+      <zone xml:id="L1_024_16" ulx="2135" uly="1041" lrx="2336" lry="4073" />
+      <zone xml:id="L1_024_17" ulx="1954" uly="1039" lrx="2144" lry="4070" />
+      <zone xml:id="L1_024_18" ulx="1768" uly="1065" lrx="1958" lry="4048" />
+      <zone xml:id="L1_024_19" ulx="1585" uly="1040" lrx="1776" lry="4084" />
+      <zone xml:id="L1_024_20" ulx="1392" uly="1045" lrx="1594" lry="4069" />
+      <zone xml:id="L1_024_21" ulx="1189" uly="1041" lrx="1403" lry="4097" />
+      <zone xml:id="L1_024_22" ulx="1007" uly="1038" lrx="1185" lry="4059" />
+      <zone xml:id="L1_024_23" ulx="792" uly="1018" lrx="989" lry="4202" />
+    </surface>
+    <surface xml:id="S1_025" sameAs="https://kokusho.nijl.ac.jp/biblio/100182380/canvas/27">
+      <graphic url="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0026.tif/full/full/0/default.jpg" sameAs="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0026.tif" width="6688px" height="4677px" />
+      <zone xml:id="L1_025_00" ulx="5607" uly="1040" lrx="5780" lry="4010" />
+      <zone xml:id="L1_025_01" ulx="5405" uly="1032" lrx="5583" lry="3995" />
+      <zone xml:id="L1_025_02" ulx="5190" uly="1034" lrx="5371" lry="3986" />
+      <zone xml:id="L1_025_03" ulx="4996" uly="1034" lrx="5171" lry="4001" />
+      <zone xml:id="L1_025_04" ulx="4807" uly="1033" lrx="4991" lry="4008" />
+      <zone xml:id="L1_025_05" ulx="4606" uly="1000" lrx="4795" lry="4012" />
+      <zone xml:id="L1_025_06" ulx="4423" uly="998" lrx="4599" lry="4022" />
+      <zone xml:id="L1_025_07" ulx="4228" uly="1005" lrx="4413" lry="4018" />
+      <zone xml:id="L1_025_08" ulx="4045" uly="1007" lrx="4211" lry="4011" />
+      <zone xml:id="L1_025_09" ulx="3847" uly="986" lrx="4024" lry="4022" />
+      <zone xml:id="L1_025_10" ulx="3659" uly="1015" lrx="3847" lry="3994" />
+      <zone xml:id="L1_025_11" ulx="3462" uly="987" lrx="3634" lry="4017" />
+      <zone xml:id="L1_025_12" ulx="2933" uly="995" lrx="3121" lry="4007" />
+      <zone xml:id="L1_025_13" ulx="2741" uly="1029" lrx="2934" lry="3998" />
+      <zone xml:id="L1_025_14" ulx="2555" uly="1006" lrx="2735" lry="4017" />
+      <zone xml:id="L1_025_15" ulx="2342" uly="1008" lrx="2533" lry="4020" />
+      <zone xml:id="L1_025_16" ulx="2136" uly="1008" lrx="2337" lry="4020" />
+      <zone xml:id="L1_025_17" ulx="1957" uly="1006" lrx="2155" lry="4033" />
+      <zone xml:id="L1_025_18" ulx="1768" uly="1014" lrx="1964" lry="4042" />
+      <zone xml:id="L1_025_19" ulx="1579" uly="1015" lrx="1785" lry="4051" />
+      <zone xml:id="L1_025_20" ulx="1370" uly="1033" lrx="1591" lry="4026" />
+      <zone xml:id="L1_025_21" ulx="1193" uly="1004" lrx="1395" lry="4052" />
+      <zone xml:id="L1_025_22" ulx="993" uly="1006" lrx="1190" lry="4042" />
+      <zone xml:id="L1_025_23" ulx="791" uly="993" lrx="984" lry="4264" />
+    </surface>
+    <surface xml:id="S1_026" sameAs="https://kokusho.nijl.ac.jp/biblio/100182380/canvas/28">
+      <graphic url="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0027.tif/full/full/0/default.jpg" sameAs="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0027.tif" width="6688px" height="4677px" />
+      <zone xml:id="L1_026_00" ulx="5597" uly="1008" lrx="5787" lry="3968" />
+      <zone xml:id="L1_026_01" ulx="5400" uly="979" lrx="5588" lry="3994" />
+      <zone xml:id="L1_026_02" ulx="5192" uly="982" lrx="5399" lry="3999" />
+      <zone xml:id="L1_026_03" ulx="4995" uly="1012" lrx="5195" lry="3983" />
+      <zone xml:id="L1_026_04" ulx="4818" uly="986" lrx="5001" lry="4007" />
+      <zone xml:id="L1_026_05" ulx="4626" uly="1010" lrx="4794" lry="3990" />
+      <zone xml:id="L1_026_06" ulx="4442" uly="998" lrx="4619" lry="4011" />
+      <zone xml:id="L1_026_07" ulx="4247" uly="994" lrx="4445" lry="4015" />
+      <zone xml:id="L1_026_08" ulx="4057" uly="993" lrx="4238" lry="4011" />
+      <zone xml:id="L1_026_09" ulx="3861" uly="989" lrx="4043" lry="4015" />
+      <zone xml:id="L1_026_10" ulx="3650" uly="989" lrx="3848" lry="4011" />
+      <zone xml:id="L1_026_11" ulx="3468" uly="998" lrx="3677" lry="4009" />
+      <zone xml:id="L1_026_12" ulx="2923" uly="1014" lrx="3125" lry="4036" />
+      <zone xml:id="L1_026_13" ulx="2743" uly="1017" lrx="2947" lry="4055" />
+      <zone xml:id="L1_026_14" ulx="2551" uly="1018" lrx="2745" lry="4075" />
+      <zone xml:id="L1_026_15" ulx="2356" uly="1018" lrx="2535" lry="4060" />
+      <zone xml:id="L1_026_16" ulx="2138" uly="1017" lrx="2346" lry="4040" />
+      <zone xml:id="L1_026_17" ulx="1945" uly="1019" lrx="2151" lry="4053" />
+      <zone xml:id="L1_026_18" ulx="1763" uly="1028" lrx="1976" lry="4062" />
+      <zone xml:id="L1_026_19" ulx="1575" uly="1035" lrx="1786" lry="4062" />
+      <zone xml:id="L1_026_20" ulx="1395" uly="1024" lrx="1582" lry="4059" />
+      <zone xml:id="L1_026_21" ulx="1199" uly="1022" lrx="1392" lry="4059" />
+      <zone xml:id="L1_026_22" ulx="990" uly="1025" lrx="1200" lry="4058" />
+      <zone xml:id="L1_026_23" ulx="793" uly="1023" lrx="1001" lry="4080" />
+    </surface>
+    <surface xml:id="S1_027" sameAs="https://kokusho.nijl.ac.jp/biblio/100182380/canvas/29">
+      <graphic url="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0028.tif/full/full/0/default.jpg" sameAs="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0028.tif" width="6688px" height="4677px" />
+      <zone xml:id="L1_027_00" ulx="5607" uly="1034" lrx="5805" lry="3988" />
+      <zone xml:id="L1_027_01" ulx="5411" uly="1011" lrx="5612" lry="4040" />
+      <zone xml:id="L1_027_02" ulx="5223" uly="1010" lrx="5407" lry="4039" />
+      <zone xml:id="L1_027_03" ulx="5017" uly="1014" lrx="5200" lry="4027" />
+      <zone xml:id="L1_027_04" ulx="4832" uly="1016" lrx="5004" lry="4022" />
+      <zone xml:id="L1_027_05" ulx="4635" uly="1017" lrx="4808" lry="4029" />
+      <zone xml:id="L1_027_06" ulx="4446" uly="1024" lrx="4632" lry="4027" />
+      <zone xml:id="L1_027_07" ulx="4273" uly="1023" lrx="4442" lry="4033" />
+      <zone xml:id="L1_027_08" ulx="4041" uly="1013" lrx="4247" lry="4053" />
+      <zone xml:id="L1_027_09" ulx="3878" uly="1022" lrx="4050" lry="4055" />
+      <zone xml:id="L1_027_10" ulx="3682" uly="1020" lrx="3862" lry="4050" />
+      <zone xml:id="L1_027_11" ulx="3470" uly="1018" lrx="3657" lry="4052" />
+      <zone xml:id="L1_027_12" ulx="2922" uly="1023" lrx="3109" lry="4055" />
+      <zone xml:id="L1_027_13" ulx="2748" uly="1033" lrx="2923" lry="4067" />
+      <zone xml:id="L1_027_14" ulx="2552" uly="1035" lrx="2739" lry="4064" />
+      <zone xml:id="L1_027_15" ulx="2346" uly="1040" lrx="2539" lry="4052" />
+      <zone xml:id="L1_027_16" ulx="2150" uly="1041" lrx="2327" lry="4048" />
+      <zone xml:id="L1_027_17" ulx="1961" uly="1030" lrx="2139" lry="4053" />
+      <zone xml:id="L1_027_18" ulx="1767" uly="1052" lrx="1962" lry="4037" />
+      <zone xml:id="L1_027_19" ulx="1582" uly="1029" lrx="1765" lry="4065" />
+      <zone xml:id="L1_027_20" ulx="1400" uly="1028" lrx="1568" lry="4075" />
+      <zone xml:id="L1_027_21" ulx="1195" uly="1030" lrx="1388" lry="4075" />
+      <zone xml:id="L1_027_22" ulx="994" uly="1034" lrx="1195" lry="4078" />
+      <zone xml:id="L1_027_23" ulx="799" uly="1026" lrx="1010" lry="4076" />
+    </surface>
+    <surface xml:id="S1_028" sameAs="https://kokusho.nijl.ac.jp/biblio/100182380/canvas/30">
+      <graphic url="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0029.tif/full/full/0/default.jpg" sameAs="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0029.tif" width="6688px" height="4677px" />
+      <zone xml:id="L1_028_00" ulx="5605" uly="1014" lrx="5781" lry="4064" />
+      <zone xml:id="L1_028_01" ulx="5417" uly="1016" lrx="5591" lry="4044" />
+      <zone xml:id="L1_028_02" ulx="5204" uly="1034" lrx="5380" lry="4043" />
+      <zone xml:id="L1_028_03" ulx="5010" uly="1010" lrx="5189" lry="4046" />
+      <zone xml:id="L1_028_04" ulx="4829" uly="1006" lrx="4996" lry="4025" />
+      <zone xml:id="L1_028_05" ulx="4636" uly="1008" lrx="4793" lry="4041" />
+      <zone xml:id="L1_028_06" ulx="4446" uly="1021" lrx="4605" lry="4039" />
+      <zone xml:id="L1_028_07" ulx="4247" uly="1020" lrx="4427" lry="4044" />
+      <zone xml:id="L1_028_08" ulx="4060" uly="1023" lrx="4235" lry="4048" />
+      <zone xml:id="L1_028_09" ulx="3858" uly="1040" lrx="4032" lry="4030" />
+      <zone xml:id="L1_028_10" ulx="3678" uly="1042" lrx="3854" lry="4026" />
+      <zone xml:id="L1_028_11" ulx="3478" uly="1005" lrx="3670" lry="4064" />
+      <zone xml:id="L1_028_12" ulx="2899" uly="1021" lrx="3124" lry="4048" />
+      <zone xml:id="L1_028_13" ulx="2731" uly="1047" lrx="2916" lry="4014" />
+      <zone xml:id="L1_028_14" ulx="2548" uly="1027" lrx="2736" lry="4039" />
+      <zone xml:id="L1_028_15" ulx="2351" uly="1023" lrx="2540" lry="4051" />
+      <zone xml:id="L1_028_16" ulx="2151" uly="1022" lrx="2336" lry="4063" />
+      <zone xml:id="L1_028_17" ulx="1958" uly="1014" lrx="2166" lry="4057" />
+      <zone xml:id="L1_028_18" ulx="1769" uly="1042" lrx="1968" lry="4017" />
+      <zone xml:id="L1_028_19" ulx="1587" uly="1025" lrx="1796" lry="4032" />
+      <zone xml:id="L1_028_20" ulx="1407" uly="1028" lrx="1606" lry="4041" />
+      <zone xml:id="L1_028_21" ulx="1220" uly="1029" lrx="1405" lry="4041" />
+      <zone xml:id="L1_028_22" ulx="1012" uly="1024" lrx="1198" lry="4057" />
+      <zone xml:id="L1_028_23" ulx="813" uly="1013" lrx="1013" lry="4101" />
+    </surface>
+    <surface xml:id="S1_029" sameAs="https://kokusho.nijl.ac.jp/biblio/100182380/canvas/31">
+      <graphic url="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0030.tif/full/full/0/default.jpg" sameAs="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0030.tif" width="6688px" height="4677px" />
+      <zone xml:id="L1_029_00" ulx="5606" uly="1031" lrx="5782" lry="4004" />
+      <zone xml:id="L1_029_01" ulx="5404" uly="1013" lrx="5603" lry="4033" />
+      <zone xml:id="L1_029_02" ulx="5217" uly="1010" lrx="5399" lry="4026" />
+      <zone xml:id="L1_029_03" ulx="5019" uly="1009" lrx="5182" lry="4030" />
+      <zone xml:id="L1_029_04" ulx="4825" uly="1004" lrx="4998" lry="4018" />
+      <zone xml:id="L1_029_05" ulx="4605" uly="997" lrx="4813" lry="4013" />
+      <zone xml:id="L1_029_06" ulx="4430" uly="1002" lrx="4633" lry="4008" />
+      <zone xml:id="L1_029_07" ulx="4256" uly="1028" lrx="4428" lry="3987" />
+      <zone xml:id="L1_029_08" ulx="4056" uly="1023" lrx="4219" lry="4014" />
+      <zone xml:id="L1_029_09" ulx="3852" uly="999" lrx="4030" lry="4023" />
+      <zone xml:id="L1_029_10" ulx="3675" uly="1023" lrx="3837" lry="3984" />
+      <zone xml:id="L1_029_11" ulx="3473" uly="993" lrx="3651" lry="4015" />
+      <zone xml:id="L1_029_12" ulx="2939" uly="1009" lrx="3115" lry="4037" />
+      <zone xml:id="L1_029_13" ulx="2745" uly="1037" lrx="2925" lry="4003" />
+      <zone xml:id="L1_029_14" ulx="2535" uly="1004" lrx="2741" lry="4044" />
+      <zone xml:id="L1_029_15" ulx="2356" uly="1008" lrx="2539" lry="4056" />
+      <zone xml:id="L1_029_16" ulx="2142" uly="1034" lrx="2344" lry="4013" />
+      <zone xml:id="L1_029_17" ulx="1945" uly="1018" lrx="2135" lry="4043" />
+      <zone xml:id="L1_029_18" ulx="1752" uly="1027" lrx="1941" lry="4042" />
+      <zone xml:id="L1_029_19" ulx="1580" uly="1051" lrx="1774" lry="4024" />
+      <zone xml:id="L1_029_20" ulx="1376" uly="1023" lrx="1590" lry="4053" />
+      <zone xml:id="L1_029_21" ulx="1199" uly="1026" lrx="1388" lry="4045" />
+      <zone xml:id="L1_029_22" ulx="987" uly="1019" lrx="1184" lry="4049" />
+      <zone xml:id="L1_029_23" ulx="802" uly="1009" lrx="1002" lry="4097" />
+    </surface>
+    <surface xml:id="S1_030" sameAs="https://kokusho.nijl.ac.jp/biblio/100182380/canvas/32">
+      <graphic url="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0031.tif/full/full/0/default.jpg" sameAs="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0031.tif" width="6688px" height="4677px" />
+      <zone xml:id="L1_030_00" ulx="5592" uly="1006" lrx="5771" lry="4020" />
+      <zone xml:id="L1_030_01" ulx="5394" uly="1012" lrx="5576" lry="4037" />
+      <zone xml:id="L1_030_02" ulx="5201" uly="1006" lrx="5380" lry="4036" />
+      <zone xml:id="L1_030_03" ulx="5012" uly="992" lrx="5192" lry="4035" />
+      <zone xml:id="L1_030_04" ulx="4810" uly="1002" lrx="4987" lry="4033" />
+      <zone xml:id="L1_030_05" ulx="4619" uly="998" lrx="4792" lry="4013" />
+      <zone xml:id="L1_030_06" ulx="4431" uly="1003" lrx="4601" lry="4035" />
+      <zone xml:id="L1_030_07" ulx="4237" uly="1005" lrx="4409" lry="4024" />
+      <zone xml:id="L1_030_08" ulx="4021" uly="1006" lrx="4217" lry="4014" />
+      <zone xml:id="L1_030_09" ulx="3836" uly="1009" lrx="4021" lry="4022" />
+      <zone xml:id="L1_030_10" ulx="3652" uly="1029" lrx="3852" lry="3985" />
+      <zone xml:id="L1_030_11" ulx="3449" uly="998" lrx="3642" lry="4008" />
+      <zone xml:id="L1_030_12" ulx="2914" uly="1023" lrx="3097" lry="4008" />
+      <zone xml:id="L1_030_13" ulx="2749" uly="1032" lrx="2907" lry="4003" />
+      <zone xml:id="L1_030_14" ulx="2546" uly="1010" lrx="2731" lry="4021" />
+      <zone xml:id="L1_030_15" ulx="2357" uly="1012" lrx="2523" lry="4024" />
+      <zone xml:id="L1_030_16" ulx="2154" uly="1034" lrx="2333" lry="3988" />
+      <zone xml:id="L1_030_17" ulx="1953" uly="1037" lrx="2170" lry="3997" />
+      <zone xml:id="L1_030_18" ulx="1780" uly="1010" lrx="1946" lry="4029" />
+      <zone xml:id="L1_030_19" ulx="1589" uly="1006" lrx="1766" lry="4024" />
+      <zone xml:id="L1_030_20" ulx="1389" uly="1032" lrx="1590" lry="4004" />
+      <zone xml:id="L1_030_21" ulx="1174" uly="998" lrx="1378" lry="4033" />
+      <zone xml:id="L1_030_22" ulx="969" uly="1003" lrx="1181" lry="4037" />
+      <zone xml:id="L1_030_23" ulx="782" uly="1008" lrx="972" lry="4048" />
+    </surface>
+    <surface xml:id="S1_031" sameAs="https://kokusho.nijl.ac.jp/biblio/100182380/canvas/33">
+      <graphic url="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0032.tif/full/full/0/default.jpg" sameAs="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0032.tif" width="6688px" height="4677px" />
+      <zone xml:id="L1_031_00" ulx="5580" uly="1008" lrx="5780" lry="4048" />
+      <zone xml:id="L1_031_01" ulx="5398" uly="1031" lrx="5584" lry="4010" />
+      <zone xml:id="L1_031_02" ulx="5212" uly="1031" lrx="5390" lry="4003" />
+      <zone xml:id="L1_031_03" ulx="4978" uly="1002" lrx="5180" lry="4015" />
+      <zone xml:id="L1_031_04" ulx="4802" uly="1030" lrx="4988" lry="3994" />
+      <zone xml:id="L1_031_05" ulx="4628" uly="1029" lrx="4777" lry="4010" />
+      <zone xml:id="L1_031_06" ulx="4425" uly="999" lrx="4597" lry="4030" />
+      <zone xml:id="L1_031_07" ulx="4240" uly="999" lrx="4419" lry="4012" />
+      <zone xml:id="L1_031_08" ulx="4032" uly="1024" lrx="4206" lry="3977" />
+      <zone xml:id="L1_031_09" ulx="3828" uly="1018" lrx="4018" lry="3981" />
+      <zone xml:id="L1_031_10" ulx="3652" uly="1013" lrx="3834" lry="3990" />
+      <zone xml:id="L1_031_11" ulx="3461" uly="996" lrx="3628" lry="3993" />
+      <zone xml:id="L1_031_12" ulx="2899" uly="1004" lrx="3124" lry="4041" />
+      <zone xml:id="L1_031_13" ulx="2715" uly="1037" lrx="2918" lry="4030" />
+      <zone xml:id="L1_031_14" ulx="2534" uly="1006" lrx="2730" lry="4058" />
+      <zone xml:id="L1_031_15" ulx="2340" uly="1048" lrx="2509" lry="2358" />
+      <zone xml:id="L1_031_16" ulx="2146" uly="1219" lrx="2350" lry="4046" />
+      <zone xml:id="L1_031_17" ulx="1936" uly="1074" lrx="2137" lry="4023" />
+      <zone xml:id="L1_031_18" ulx="1758" uly="1038" lrx="1959" lry="4033" />
+      <zone xml:id="L1_031_19" ulx="1580" uly="1017" lrx="1771" lry="4063" />
+      <zone xml:id="L1_031_20" ulx="1399" uly="1036" lrx="1556" lry="2996" />
+      <zone xml:id="L1_031_21" ulx="1178" uly="1247" lrx="1399" lry="4064" />
+      <zone xml:id="L1_031_22" ulx="980" uly="1014" lrx="1169" lry="4061" />
+      <zone xml:id="L1_031_23" ulx="789" uly="1003" lrx="981" lry="4096" />
+    </surface>
+    <surface xml:id="S1_032" sameAs="https://kokusho.nijl.ac.jp/biblio/100182380/canvas/34">
+      <graphic url="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0033.tif/full/full/0/default.jpg" sameAs="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0033.tif" width="6688px" height="4677px" />
+      <zone xml:id="L1_032_00" ulx="5578" uly="1006" lrx="5770" lry="4026" />
+      <zone xml:id="L1_032_01" ulx="5381" uly="1004" lrx="5586" lry="4029" />
+      <zone xml:id="L1_032_02" ulx="5196" uly="1020" lrx="5385" lry="3995" />
+      <zone xml:id="L1_032_03" ulx="5000" uly="1023" lrx="5179" lry="4007" />
+      <zone xml:id="L1_032_04" ulx="4797" uly="1023" lrx="4979" lry="4004" />
+      <zone xml:id="L1_032_05" ulx="4611" uly="1000" lrx="4788" lry="4020" />
+      <zone xml:id="L1_032_06" ulx="4416" uly="1028" lrx="4611" lry="3997" />
+      <zone xml:id="L1_032_07" ulx="4230" uly="1000" lrx="4413" lry="4003" />
+      <zone xml:id="L1_032_08" ulx="4033" uly="1020" lrx="4218" lry="3975" />
+      <zone xml:id="L1_032_09" ulx="3838" uly="1024" lrx="4023" lry="3980" />
+      <zone xml:id="L1_032_10" ulx="3663" uly="1021" lrx="3832" lry="3974" />
+      <zone xml:id="L1_032_11" ulx="3459" uly="987" lrx="3646" lry="4007" />
+      <zone xml:id="L1_032_12" ulx="2894" uly="989" lrx="3097" lry="3996" />
+      <zone xml:id="L1_032_13" ulx="2732" uly="987" lrx="2900" lry="4008" />
+      <zone xml:id="L1_032_14" ulx="2535" uly="1007" lrx="2704" lry="3972" />
+      <zone xml:id="L1_032_15" ulx="2331" uly="974" lrx="2509" lry="4001" />
+      <zone xml:id="L1_032_16" ulx="2137" uly="971" lrx="2320" lry="4010" />
+      <zone xml:id="L1_032_17" ulx="1931" uly="988" lrx="2136" lry="3973" />
+      <zone xml:id="L1_032_18" ulx="1760" uly="961" lrx="1959" lry="4002" />
+      <zone xml:id="L1_032_19" ulx="1563" uly="981" lrx="1724" lry="2238" />
+      <zone xml:id="L1_032_20" ulx="1390" uly="1180" lrx="1585" lry="3984" />
+      <zone xml:id="L1_032_21" ulx="1189" uly="969" lrx="1386" lry="3988" />
+      <zone xml:id="L1_032_22" ulx="1005" uly="955" lrx="1185" lry="3978" />
+      <zone xml:id="L1_032_23" ulx="813" uly="949" lrx="982" lry="2427" />
+    </surface>
+    <surface xml:id="S1_033" sameAs="https://kokusho.nijl.ac.jp/biblio/100182380/canvas/35">
+      <graphic url="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0034.tif/full/full/0/default.jpg" sameAs="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0034.tif" width="6688px" height="4677px" />
+      <zone xml:id="L1_033_00" ulx="5573" uly="1152" lrx="5755" lry="3980" />
+      <zone xml:id="L1_033_01" ulx="5369" uly="943" lrx="5558" lry="3964" />
+      <zone xml:id="L1_033_02" ulx="5172" uly="949" lrx="5362" lry="3963" />
+      <zone xml:id="L1_033_03" ulx="4996" uly="933" lrx="5172" lry="3982" />
+      <zone xml:id="L1_033_04" ulx="4791" uly="945" lrx="4973" lry="3975" />
+      <zone xml:id="L1_033_05" ulx="4594" uly="948" lrx="4776" lry="3975" />
+      <zone xml:id="L1_033_06" ulx="4415" uly="943" lrx="4584" lry="3965" />
+      <zone xml:id="L1_033_07" ulx="4218" uly="940" lrx="4404" lry="3965" />
+      <zone xml:id="L1_033_08" ulx="4030" uly="944" lrx="4195" lry="3971" />
+      <zone xml:id="L1_033_09" ulx="3823" uly="958" lrx="3991" lry="3965" />
+      <zone xml:id="L1_033_10" ulx="3621" uly="946" lrx="3806" lry="3958" />
+      <zone xml:id="L1_033_11" ulx="3450" uly="938" lrx="3608" lry="3969" />
+      <zone xml:id="L1_033_12" ulx="2933" uly="1001" lrx="3105" lry="3988" />
+      <zone xml:id="L1_033_13" ulx="2738" uly="991" lrx="2913" lry="3991" />
+      <zone xml:id="L1_033_14" ulx="2542" uly="990" lrx="2723" lry="4009" />
+      <zone xml:id="L1_033_15" ulx="2359" uly="987" lrx="2526" lry="4008" />
+      <zone xml:id="L1_033_16" ulx="2149" uly="984" lrx="2328" lry="3999" />
+      <zone xml:id="L1_033_17" ulx="1946" uly="985" lrx="2137" lry="4002" />
+      <zone xml:id="L1_033_18" ulx="1760" uly="984" lrx="1962" lry="4003" />
+      <zone xml:id="L1_033_19" ulx="1573" uly="984" lrx="1766" lry="4009" />
+      <zone xml:id="L1_033_20" ulx="1377" uly="982" lrx="1569" lry="4010" />
+      <zone xml:id="L1_033_21" ulx="1194" uly="982" lrx="1379" lry="4005" />
+      <zone xml:id="L1_033_22" ulx="994" uly="983" lrx="1184" lry="4008" />
+      <zone xml:id="L1_033_23" ulx="776" uly="973" lrx="976" lry="4083" />
+    </surface>
+    <surface xml:id="S1_034" sameAs="https://kokusho.nijl.ac.jp/biblio/100182380/canvas/36">
+      <graphic url="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0035.tif/full/full/0/default.jpg" sameAs="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0035.tif" width="6688px" height="4677px" />
+      <zone xml:id="L1_034_00" ulx="5604" uly="999" lrx="5782" lry="3973" />
+      <zone xml:id="L1_034_01" ulx="5411" uly="984" lrx="5579" lry="3987" />
+      <zone xml:id="L1_034_02" ulx="5195" uly="996" lrx="5394" lry="3981" />
+      <zone xml:id="L1_034_03" ulx="5000" uly="972" lrx="5189" lry="4010" />
+      <zone xml:id="L1_034_04" ulx="4809" uly="987" lrx="4983" lry="3980" />
+      <zone xml:id="L1_034_05" ulx="4623" uly="973" lrx="4794" lry="3984" />
+      <zone xml:id="L1_034_06" ulx="4427" uly="974" lrx="4607" lry="3992" />
+      <zone xml:id="L1_034_07" ulx="4241" uly="969" lrx="4411" lry="4005" />
+      <zone xml:id="L1_034_08" ulx="4046" uly="966" lrx="4217" lry="3989" />
+      <zone xml:id="L1_034_09" ulx="3826" uly="977" lrx="4019" lry="3943" />
+      <zone xml:id="L1_034_10" ulx="3661" uly="950" lrx="3817" lry="3986" />
+      <zone xml:id="L1_034_11" ulx="3458" uly="950" lrx="3634" lry="3993" />
+      <zone xml:id="L1_034_12" ulx="2924" uly="987" lrx="3102" lry="4003" />
+      <zone xml:id="L1_034_13" ulx="2723" uly="1015" lrx="2908" lry="3970" />
+      <zone xml:id="L1_034_14" ulx="2546" uly="999" lrx="2709" lry="3998" />
+      <zone xml:id="L1_034_15" ulx="2357" uly="995" lrx="2522" lry="4001" />
+      <zone xml:id="L1_034_16" ulx="2144" uly="999" lrx="2322" lry="3968" />
+      <zone xml:id="L1_034_17" ulx="1956" uly="982" lrx="2154" lry="3994" />
+      <zone xml:id="L1_034_18" ulx="1776" uly="981" lrx="1959" lry="3997" />
+      <zone xml:id="L1_034_19" ulx="1587" uly="981" lrx="1782" lry="4001" />
+      <zone xml:id="L1_034_20" ulx="1384" uly="980" lrx="1586" lry="4019" />
+      <zone xml:id="L1_034_21" ulx="1181" uly="975" lrx="1387" lry="4000" />
+      <zone xml:id="L1_034_22" ulx="971" uly="977" lrx="1171" lry="3985" />
+      <zone xml:id="L1_034_23" ulx="753" uly="966" lrx="964" lry="4088" />
+    </surface>
+    <surface xml:id="S1_035" sameAs="https://kokusho.nijl.ac.jp/biblio/100182380/canvas/37">
+      <graphic url="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0036.tif/full/full/0/default.jpg" sameAs="https://kokusho.nijl.ac.jp/api/iiif/100182380/v4/0358/0358-03703/0358-03703-0036.tif" width="6688px" height="4677px" />
+      <zone xml:id="L1_035_00" ulx="5585" uly="989" lrx="5759" lry="4016" />
+      <zone xml:id="L1_035_01" ulx="5378" uly="990" lrx="5558" lry="4023" />
+      <zone xml:id="L1_035_02" ulx="5183" uly="1008" lrx="5350" lry="3981" />
+      <zone xml:id="L1_035_03" ulx="4982" uly="995" lrx="5161" lry="3981" />
+      <zone xml:id="L1_035_04" ulx="4793" uly="974" lrx="4978" lry="4006" />
+      <zone xml:id="L1_035_05" ulx="4603" uly="997" lrx="4779" lry="3986" />
+      <zone xml:id="L1_035_06" ulx="4419" uly="975" lrx="4596" lry="4003" />
+      <zone xml:id="L1_035_07" ulx="4237" uly="967" lrx="4405" lry="3987" />
+      <zone xml:id="L1_035_08" ulx="4035" uly="960" lrx="4199" lry="3984" />
+      <zone xml:id="L1_035_09" ulx="3823" uly="953" lrx="4012" lry="3976" />
+      <zone xml:id="L1_035_10" ulx="3646" uly="976" lrx="3805" lry="3947" />
+      <zone xml:id="L1_035_11" ulx="3451" uly="975" lrx="3626" lry="3952" />
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <p n="22"><s><pb n="22ウ" facs="#S1_024"/>をうちまもりて<ruby><rb>居</rb><rt>ゐ</rt></ruby>たるに、<note>〔帝ガ〕</note>なよなよとことさらび、<ruby><rb>艶</rb><rt>えん</rt></ruby>なる御<ruby><rb>衣</rb><rt>ぞ</rt></ruby>の匂ひばかりうち<ruby><rb>薫</rb><rt>かを</rt></ruby>りて、いとやをら<ruby><rb>屏</rb><rt>びやう</rt></ruby><ruby><rb>風</rb><rt>ぶ</rt></ruby><ruby><rb>押</rb><rt>お</rt></ruby>し<ruby><rb>開</rb><rt>あ</rt></ruby>けて<ruby><rb>入</rb><rt>い</rt></ruby>らせ給ふを、<note>〔女君ハ〕</note><ruby><rb>思</rb><rt>おぼ</rt></ruby>し<ruby><rb>寄</rb><rt>よ</rt></ruby>らず、<said aloud="false" who="#女君"><persName corresp="#大皇の宮">宮</persName>の<ruby><rb>帰</rb><rt>かへ</rt></ruby>らせ<ruby><rb>給</rb><rt>たま</rt></ruby>ふか</said>、と<ruby><rb>思</rb><rt>おぼ</rt></ruby>せば、いとやはらかに<ruby><rb>起</rb><rt>お</rt></ruby>き<ruby><rb>上</rb><rt>あ</rt></ruby>がり給ふを、<note>〔帝ガ〕</note>やがて<ruby><rb>寄</rb><rt>よ</rt></ruby>りて<ruby><rb>捕</rb><rt>と</rt></ruby>らへさせ<ruby><rb>給</rb><rt>たま</rt></ruby>へるに、いとあさましとは世のつねなり。</s></p>
+      <p n="23"><s><ruby><rb>影</rb><rt>かげ</rt></ruby>につきたるやうなる<persName corresp="#男君">内のおとど</persName>など、ここにてはかかるべきやうなし。</s><s>人は<ruby><rb>誰</rb><rt>たれ</rt></ruby>かは<ruby><rb>紛</rb><rt>まが</rt></ruby>ふべくもあらぬ御けはひなるに、<note>〔女君ハ〕</note>なかなか<ruby><rb>死</rb><rt>し</rt></ruby>ぬる心<ruby><rb>地</rb><rt>ち</rt></ruby>して、ものもおぼえず、かきくらさるる心<ruby><rb>惑</rb><rt>まど</rt></ruby>ひのなかにも、<said aloud="false" who="#女君">あないみじ、<persName corresp="#男君">内のおとど</persName>の<choice><corr xml:id="corr_001" type="erratum" source="#前 #国"><ruby><rb>聞</rb><rt>き</rt></ruby>き</corr><sic>きく</sic></choice><ruby><rb>思</rb><rt>おぼ</rt></ruby>さんことよ</said>、<choice><corr xml:id="corr_002" type="erratum" source="#前 #実イ">とは、ふと</corr><sic>といふと</sic></choice>おぼえて、<said aloud="false" who="#女君">あさましう、<note>〔帝ガ〕</note>あやしと御覧じ<ruby><rb>思</rb><rt>おぼ</rt></ruby>さん<choice><corr xml:id="corr_003" type="erratum" source="意改">ことは</corr><sic>事い</sic></choice></said>、と<ruby><rb>思</rb><rt>おぼ</rt></ruby>して、<ruby><rb>汗</rb><rt>あせ</rt></ruby>になりて水のやうにわななきたる気色、<note>〔帝ハ〕</note>我もなかなかなる御<ruby><rb>心</rb><rt>こころ</rt></ruby><ruby><rb>惑</rb><rt>まど</rt></ruby>ひを<ruby><rb>鎮</rb><rt>しづ</rt></ruby>めさせ給ふ<choice><corr xml:id="corr_004" type="erratum" source="#前 #狩">ほど、とみに</corr><sic>程にみに</sic></choice>ものも<ruby><rb>言</rb><rt>い</rt></ruby>はれさせ給はず。</s><s>とばかり<pb n="23オ" facs="#S1_024"/><ruby><rb>思</rb><rt>おぼ</rt></ruby>し<ruby><rb>鎮</rb><rt>しづ</rt></ruby>めて、<said aloud="true" who="#帝">「<s>あな心<ruby><rb>憂</rb><rt>う</rt></ruby>。</s><s>こは、いとかうもの<ruby><rb>思</rb><rt>おぼ</rt></ruby>し<ruby><rb>知</rb><rt>し</rt></ruby>るまじきほどかは。</s><ruby><rb>憂</rb><rt>う</rt></ruby>き<ruby><rb>我</rb><rt>われ</rt></ruby>からは、かくこそ<ruby><rb>児</rb><rt>ちご</rt></ruby>になり<ruby><rb>返</rb><rt>かへ</rt></ruby>り<ruby><rb>給</rb><rt>たま</rt></ruby>ふ人もありけれ」</said>など、いと<ruby><rb>恥</rb><rt>は</rt></ruby>づかしげにあはめさせ給ふも、<note>〔女君ハ〕</note><ruby><rb>何</rb><rt>なに</rt></ruby>事も<ruby><rb>聞</rb><rt>き</rt></ruby>き<ruby><rb>分</rb><rt>わ</rt></ruby>かれず、人の<ruby><rb>聞</rb><rt>き</rt></ruby>き<ruby><rb>思</rb><rt>おも</rt></ruby>はんさまもうち思ひつづけられず、<said aloud="false" who="#女君">いかさまにして<ruby><rb>消</rb><rt>き</rt></ruby>えも<ruby><rb>入</rb><rt>い</rt></ruby>りなばや</said>、と、ひたふるにとりもあへず涙に<ruby><rb>沈</rb><rt>しづ</rt></ruby>むさまの、あまり世に<ruby><rb>知</rb><rt>し</rt></ruby>らずめづらかなるに、<said aloud="false" who="#帝">しばしこしらへて心をのどめさせん</said>、と<ruby><rb>思</rb><rt>おぼ</rt></ruby>しめせば、あながちにさま<ruby><rb>悪</rb><rt>あ</rt></ruby>しうももてなさせたまはで、<said aloud="true" who="#帝">「<s>まことに我が身思ひ<ruby><rb>知</rb><rt>し</rt></ruby>られ、心<ruby><rb>憂</rb><rt>う</rt></ruby>く、<ruby><rb>若々</rb><rt>わかわか</rt></ruby>しき御心かな。</s><s><ruby><rb>昔</rb><rt>むかし</rt></ruby>より、<ruby><rb>思</rb><rt>おも</rt></ruby>ふ心をむなしうないて年<ruby><rb>頃</rb><rt>ごろ</rt></ruby>を<ruby><rb>経</rb><rt>へ</rt></ruby>て思ひわたるさま、<persName corresp="#故関白"><ruby><rb>故</rb><rt>こ</rt></ruby>おとど</persName>、<ruby><rb>親</rb><rt>した</rt></ruby>しかるべき人といふなかにも<ruby><rb>幼</rb><rt>をさな</rt></ruby>くより<ruby><rb>分</rb><rt>わ</rt></ruby>きて<ruby><rb>親</rb><rt>した</rt></ruby>しう<ruby><rb>慣</rb><rt>な</rt></ruby>らひ思ひて、御<ruby><rb>事</rb><rt>こと</rt></ruby>を<ruby><rb>限</rb><rt>かぎ</rt></ruby>りなく<ruby><rb>思</rb><rt>おも</rt></ruby>ひけるままに、<q who="#故関白">『<ruby><rb>亡</rb><rt>な</rt></ruby>からん<ruby><rb>後</rb><rt>のち</rt></ruby>、かならずたづね<pb n="23ウ" facs="#S1_025"/><ruby><rb>知</rb><rt>し</rt></ruby>り<ruby><rb>聞</rb><rt>き</rt></ruby>こえよ』</q>と、心<ruby><rb>苦</rb><rt>ぐる</rt></ruby>しかりける<persName corresp="#故関白娘姉妹"><ruby><rb>娘</rb><rt>むすめ</rt></ruby>ども</persName>のあまたありけるをばさも<ruby><rb>言</rb><rt>い</rt></ruby>はず、ただ御<ruby><rb>事</rb><rt>こと</rt></ruby>をのみいみじう。</s><s><ruby><rb>折々</rb><rt>をりをり</rt></ruby>のことも<ruby><rb>聞</rb><rt>き</rt></ruby>こえ<ruby><rb>出</rb><rt>い</rt></ruby>で、恋しき<ruby><rb>昔</rb><rt>むかし</rt></ruby>の<ruby><rb>形</rb><rt>かた</rt></ruby><ruby><rb>見</rb><rt>み</rt></ruby>とも思ひて、<ruby><rb>渡</rb><rt>わた</rt></ruby>る<ruby><rb>度</rb><rt>たび</rt></ruby>ごとに<ruby><rb>消息</rb><rt>せうそこ</rt></ruby><ruby><rb>聞</rb><rt>き</rt></ruby>こゆれ、<ruby><rb>男</rb><rt>をとこ</rt></ruby>も女も<ruby><rb>一</rb><rt>ひと</rt></ruby><ruby><rb>言</rb><rt>こと</rt></ruby>うち<ruby><rb>出</rb><rt>い</rt></ruby>づる、<ruby><rb>聞</rb><rt>き</rt></ruby>き<ruby><rb>過</rb><rt>す</rt></ruby>ごされぬものと<ruby><rb>慣</rb><rt>な</rt></ruby>らひにたるを、<note>〔女君ノ〕</note>いとうたてある御心ときめきの、なかなかもの<ruby><rb>教</rb><rt>をし</rt></ruby>へ<ruby><rb>顔</rb><rt>がほ</rt></ruby>なるやうに<ruby><rb>聞</rb><rt>き</rt></ruby>き<ruby><rb>入</rb><rt>い</rt></ruby>れ<ruby><rb>給</rb><rt>たま</rt></ruby>はぬが心<ruby><rb>憂</rb><rt>う</rt></ruby>さに、まかでなば、まいて、いかでかは。</s><s><ruby><rb>思</rb><rt>おも</rt></ruby>ふさまに<ruby><rb>定</rb><rt>さだ</rt></ruby>まり給ひなば、つゆの<ruby><rb>隙</rb><rt>すき</rt></ruby><ruby><rb>間</rb><rt>ま</rt></ruby>も世にものしたまはじを、さても心を<ruby><rb>交</rb><rt>か</rt></ruby>はす<ruby><rb>方</rb><rt>かた</rt></ruby>にこそ、<ruby><rb>隙</rb><rt>ひま</rt></ruby>なき<ruby><rb>関守</rb><rt>せきもり</rt></ruby>より<ruby><rb>絶</rb><rt>た</rt></ruby>えず<ruby><rb>言</rb><rt>こと</rt></ruby>の葉を<ruby><rb>通</rb><rt>かよ</rt></ruby>ふ道にもありけめ、身のおぼえ<ruby><rb>片端</rb><rt>かたはし</rt></ruby>に、いみじく<ruby><rb>屈</rb><rt>くん</rt></ruby>じ<ruby><rb>卑</rb><rt>ひ</rt></ruby><ruby><rb>下</rb><rt>げ</rt></ruby>せられて、かくてものし<ruby><rb>給</rb><rt>たま</rt></ruby>ふほど、<ruby><rb>昔</rb><rt>むかし</rt></ruby>よりの心のうちを、あはれとも<choice><corr xml:id="corr_005" type="erratum" source="#前">心<ruby><rb>憂</rb><rt>う</rt></ruby>し</corr><sic>心さし</sic></choice>とも<ruby><rb>聞</rb><rt>き</rt></ruby>こえ<ruby><rb>知</rb><rt>し</rt></ruby>らせん、とて、<note>〔女君ガ〕</note>こなたに<ruby><rb>渡</rb><rt>わた</rt></ruby>り<ruby><rb>参</rb><rt>まゐ</rt></ruby><pb n="24オ" facs="#S1_025"/>り給ふと<ruby><rb>聞</rb><rt>き</rt></ruby>きて、よき<ruby><rb>隙</rb><rt>ひま</rt></ruby>ななり、とうち<ruby><rb>忍</rb><rt>しの</rt></ruby>び<ruby><rb>参</rb><rt>まゐ</rt></ruby>り<ruby><rb>来</rb><rt>き</rt></ruby>つるを、いと<ruby><rb>憂</rb><rt>う</rt></ruby>くも<ruby><rb>怖</rb><rt>お</rt></ruby>ぢ<ruby><rb>惑</rb><rt>まど</rt></ruby>ひ<ruby><rb>給</rb><rt>たま</rt></ruby>へるかな。</s><s>ことわりなれど、またいとかばかりには、などてか。</s><s><ruby><rb>契</rb><rt>（ちぎ）</rt></ruby>り<ruby><rb>遠</rb><rt>とほ</rt></ruby>くものし給ふと見てしかば、世のゆるしあるまじき<ruby><rb>今</rb><rt>いま</rt></ruby>しも、<ruby><rb>残</rb><rt>のこ</rt></ruby>りなく<ruby><rb>情</rb><rt>なさけ</rt></ruby>なき心を見えたてまつらん、とは思ひも<ruby><rb>寄</rb><rt>よ</rt></ruby>らぬものを、いかに<persName corresp="#男君">ひたふるなる人</persName>のもてなしに思ひ<ruby><rb>慣</rb><rt>な</rt></ruby>らひ給ひにける御<ruby><rb>心</rb><rt>こころ</rt></ruby>ときめきこそ、なかなか<ruby><rb>浅</rb><rt>あさ</rt></ruby>けれ。</s><s>よし、心<ruby><rb>見</rb><rt>み</rt></ruby><ruby><rb>給</rb><rt>たま</rt></ruby>へ。</s><s>げにや、御心よりほかに見えたてまつりける、と、ただ心を<ruby><rb>鎮</rb><rt>しづ</rt></ruby>めて、<ruby><rb>聞</rb><rt>き</rt></ruby>こえんことをよく<ruby><rb>聞</rb><rt>き</rt></ruby>き<ruby><rb>給</rb><rt>たま</rt></ruby>ひて、げに<q>『あはれ』</q>とも、また<q>『にくし』</q>とも、<ruby><rb>一言</rb><rt>ひとこと</rt></ruby><ruby><rb>答</rb><rt>こた</rt></ruby>へ<ruby><rb>給</rb><rt>たま</rt></ruby>へ。</s>ただ人や、人の心ゆるさぬ<ruby><rb>振</rb><rt>ふ</rt></ruby>る<ruby><rb>舞</rb><rt>ま</rt></ruby>ひをも<ruby><rb>押</rb><rt>お</rt></ruby>し<ruby><rb>立</rb><rt>た</rt></ruby>つらん、いとかくところせき身は、人の<ruby><rb>進</rb><rt>すす</rt></ruby>み<ruby><rb>参</rb><rt>まゐ</rt></ruby>り、もしはのぼりなどするを、<ruby><rb>待</rb><rt>ま</rt></ruby>ちかけつつのみ見るもの、と<ruby><rb>慣</rb><rt>な</rt></ruby>らひにたれば、御心ゆるされぬ<ruby><rb>乱</rb><rt>みだ</rt></ruby>れはよもせじとよ」</said>と、い<pb n="24ウ" facs="#S1_026"/>とのどやかに<ruby><rb>恥</rb><rt>は</rt></ruby>づかしげに、<ruby><rb>情</rb><rt>なさけ</rt></ruby>なき<ruby><rb>乱</rb><rt>みだ</rt></ruby>れはせさせ給はぬに、</s></p>
+      <p n="24"><s><note>〔女君ハ〕</note><ruby><rb>少</rb><rt>すこ</rt></ruby>しづつ<ruby><rb>生</rb><rt>い</rt></ruby>き<ruby><rb>出</rb><rt>い</rt></ruby>づる心地するにしも、<said aloud="false" who="#女君">あな、あさまし</said>、<said aloud="false" who="#女君">よろづにのたまふに、いかにも<ruby><rb>我</rb><rt>わ</rt></ruby>が<ruby><rb>動</rb><rt>うご</rt></ruby>くべくもあらぬに、<ruby><rb>思</rb><rt>おぼ</rt></ruby>しわづらひ、ついに<persName corresp="#大皇宮">宮</persName>の<ruby><rb>構</rb><rt>かま</rt></ruby>へ給ふことのさまや</said>、<said aloud="false" who="#女君">など</said>、<said aloud="false" who="#女君">かくてはまた<persName corresp="#男君">内のおとど</persName>にいかなることを<ruby><rb>言</rb><rt>い</rt></ruby>ひ<ruby><rb>聞</rb><rt>き</rt></ruby>かせ給ふらんとすらん</said>、<said aloud="false" who="#女君"><ruby><rb>何</rb><rt>なに</rt></ruby>し、<persName corresp="#女一宮">やむごとなき<ruby><rb>基</rb><rt>もとゐ</rt></ruby></persName>を<ruby><rb>見</rb><rt>み</rt></ruby>ながら、我はこよなきおとりざまにて、<ruby><rb>交</rb><rt>ま</rt></ruby>じらん<ruby><rb>方</rb><rt>かた</rt></ruby>をこそ、すべてあるまじきことにも、あながちにもかけ<ruby><rb>離</rb><rt>はな</rt></ruby>れつつ<choice><corr xml:id="corr_006" type="erratum" source="#前"><ruby><rb>恨</rb><rt>うら</rt></ruby>みらるれ</corr><sic>うらみしるれ</sic></choice>、それよりほかにつゆも<ruby><rb>怠</rb><rt>おこた</rt></ruby>りありて<ruby><rb>聞</rb><rt>き</rt></ruby>きうとまれんな</said>、<said aloud="false" who="#女君">おほかたにとりてもあるまじきことなりしに、<ruby><rb>我</rb><rt>わ</rt></ruby>が心にもあらずもてなされにし<ruby><rb>藻</rb><rt>も</rt></ruby><ruby><rb>塩</rb><rt>しほ</rt></ruby>の<ruby><rb>煙</rb><rt>けぶり</rt></ruby>は<ruby><rb>命</rb><rt>いのち</rt></ruby>を<ruby><rb>限</rb><rt>かぎ</rt></ruby>るまでおぼえしを、まいて、この<ruby><rb>際</rb><rt>きは</rt></ruby>はいささかの<ruby><rb>迷</rb><rt>まよ</rt></ruby>ひこそありけれ</said>、と<note>〔男君ニ〕</note><ruby><rb>聞</rb><rt>き</rt></ruby>こえん<ruby><rb>恥</rb><rt>は</rt></ruby>づかしさを<ruby><rb>思</rb><rt>おも</rt></ruby>ふに、<pb n="25オ" facs="#S1_026"/>なほ<ruby><rb>消</rb><rt>き</rt></ruby>えぬ、わびしくて、<said aloud="false" who="#女君"><ruby><rb>明日</rb><rt>あす</rt></ruby>までありと<ruby><rb>聞</rb><rt>き</rt></ruby>こえずもがな</said>、とぞ思ひ<ruby><rb>惑</rb><rt>まど</rt></ruby>はるるや。</s></p>
+      <p n="25"><s><note>〔帝ガ〕</note>いよいよなごめこしらへさせ給ふも、<note>〔女君ハ〕</note><ruby><rb>耳</rb><rt>みみ</rt></ruby>にも<ruby><rb>入</rb><rt>い</rt></ruby>らず、おそろしくいみじくゆゆしくおぼゆれど、かくのみ<ruby><rb>沈</rb><rt>しづ</rt></ruby>み<ruby><rb>入</rb><rt>い</rt></ruby>るをも、げに、あな、いとほし、と<ruby><rb>言</rb><rt>い</rt></ruby>ひ<ruby><rb>寄</rb><rt>よ</rt></ruby>りて<ruby><rb>引</rb><rt>ひ</rt></ruby>き<ruby><rb>放</rb><rt>はな</rt></ruby>つべき人もなし。</s><s>我が<ruby><rb>供</rb><rt>とも</rt></ruby>なる人はさし<ruby><rb>離</rb><rt>はな</rt></ruby>れて、もののおぼえざりつるままに、<persName corresp="#宣旨の君"><ruby><rb>宣</rb><rt>せん</rt></ruby><ruby><rb>旨</rb><rt>じ</rt></ruby>の君</persName>の<ruby><rb>唐</rb><rt>から</rt></ruby><ruby><rb>衣</rb><rt>ぎぬ</rt></ruby>の袖ばかりをひかへたりつるも、<note>〔宣旨の君ハ〕</note>いとかたはらいたかりければ、心<ruby><rb>苦</rb><rt>ぐる</rt></ruby>しくいとほしく<ruby><rb>思</rb><rt>おも</rt></ruby>ふ<ruby><rb>思</rb><rt>おも</rt></ruby>ふ、<ruby><rb>脱</rb><rt>ぬ</rt></ruby>ぎやりて<ruby><rb>御</rb><rt>み</rt></ruby>几帳の<ruby><rb>後</rb><rt>うしろ</rt></ruby>にゐざり<ruby><rb>退</rb><rt>の</rt></ruby>きにたり。</s><s>せん<ruby><rb>方</rb><rt>かた</rt></ruby>なければ、<said aloud="false" who="#女君"><persName corresp="#男君">内のおとど</persName>に<ruby><rb>言</rb><rt>い</rt></ruby>ひ<ruby><rb>聞</rb><rt>き</rt></ruby>かせ給はんことはただおなじことなれど、<ruby><rb>我</rb><rt>わ</rt></ruby>が心の<ruby><rb>問</rb><rt>と</rt></ruby>はんにだに、心<ruby><rb>清</rb><rt>きよ</rt></ruby>く、<ruby><rb>底</rb><rt>そこ</rt></ruby>の光をかこつ<ruby><rb>方</rb><rt>かた</rt></ruby>にも</said>、と<ruby><rb>思</rb><rt>おも</rt></ruby>へば、<said aloud="false" who="#女君"><note>〔帝ガ〕</note>かうのたまはするに、なごやかに御<ruby><rb>答</rb><rt>こた</rt></ruby>へをも申してただ<ruby><rb>疾</rb><rt>と</rt></ruby>く<ruby><rb>立</rb><rt>た</rt></ruby>ち<ruby><rb>離</rb><rt>はな</rt></ruby>れなん</said>、と、せめて心を<ruby><rb>鎮</rb><rt>しづ</rt></ruby>め、<ruby><rb>涙</rb><rt>なみだ</rt></ruby>をとどめても、<pb n="25ウ" facs="#S1_027"/><ruby><rb>聞</rb><rt>き</rt></ruby>こえ<ruby><rb>出</rb><rt>い</rt></ruby>でん<ruby><rb>言</rb><rt>こと</rt></ruby>の<ruby><rb>葉</rb><rt>は</rt></ruby>もなく、くちをしう<ruby><rb>消</rb><rt>き</rt></ruby>え<ruby><rb>果</rb><rt>は</rt></ruby>てにたる心地するを、あながちに<choice><corr xml:id="corr_007" type="erratum" source="#実">思ひ<ruby><rb>起</rb><rt>お</rt></ruby>こして</corr><sic>思ひおとして</sic></choice>、<said aloud="true" who="#女君">「いとよく<ruby><rb>思</rb><rt>おも</rt></ruby>ひもあへぬさまならで、いとよくうけたまはり<choice><corr xml:id="corr_008" type="excess" source="意改">なんかし</corr><sic>なんむかし</sic></choice>、人<ruby><rb>目</rb><rt>め</rt></ruby>心<ruby><rb>憂</rb><rt>う</rt></ruby>く、<ruby><rb>言</rb><rt>い</rt></ruby>ふかひなきさまに<ruby><rb>思</rb><rt>おぼ</rt></ruby>し<ruby><rb>寄</rb><rt>よ</rt></ruby>らせ給ひけるは、<ruby><rb>数</rb><rt>かず</rt></ruby>ならぬ身をことわりに思ひたまへ<ruby><rb>知</rb><rt>し</rt></ruby>るに、<ruby><rb>乱</rb><rt>みだ</rt></ruby>り心<ruby><rb>地</rb><rt>ち</rt></ruby>もくらさるるやうにて、えこそ<choice><corr xml:id="corr_009" type="omission" source="#前 #国">うけたまはり<ruby><rb>分</rb><rt>わ</rt></ruby>く</corr><sic>けたまはりわく</sic></choice>まじう侍れ」</said>と、<said aloud="false" who="#女君">いみじうすくよかに<ruby><rb>言</rb><rt>い</rt></ruby>ひなさん</said>、と、<ruby><rb>何</rb><rt>なに</rt></ruby>の<ruby><rb>情</rb><rt>なさけ</rt></ruby>もつけず、えもつづけやらず、かことがましげなるけはひの、<note>〔帝ハ〕</note>いとど、らうたくうつくしう心にのみしみまさりて<ruby><rb>思</rb><rt>おぼ</rt></ruby>さるれど、</s></p>
+      <p n="26"><s><said aloud="false" who="#帝">まことに、ただかく<ruby><rb>行</rb><rt>ゆ</rt></ruby>く<ruby><rb>手</rb><rt>て</rt></ruby>に<ruby><rb>情</rb><rt>なさけ</rt></ruby>なく、あながちに<ruby><rb>押</rb><rt>お</rt></ruby>し<ruby><rb>立</rb><rt>た</rt></ruby>ちても、<note>〔女君ガ〕</note>かばかり<ruby><rb>思</rb><rt>おも</rt></ruby>ひ<ruby><rb>惑</rb><rt>まど</rt></ruby>ふにては、<ruby><rb>憂</rb><rt>う</rt></ruby>し、つらし、と思ひ<ruby><rb>入</rb><rt>い</rt></ruby>りて、やがて<ruby><rb>今</rb><rt>いま</rt></ruby>は<ruby><rb>参</rb><rt>まゐ</rt></ruby>らずなりなば、<ruby><rb>軽</rb><rt>かろ</rt></ruby>らかにせめてたづね<ruby><rb>寄</rb><rt>よ</rt></ruby>るべきにもあらぬに、いま<ruby><rb>少</rb><rt>すこ</rt></ruby>しわびしさのみこ<pb n="26オ" facs="#S1_027"/>そまさらめ、なにのかひあるべきにもあらず</said>、<said aloud="false" who="#帝">内侍の<ruby><rb>督</rb><rt>かみ</rt></ruby><ruby><rb>候</rb><rt>さぶら</rt></ruby>ふ、おろかなるべくもあらざめる心ざしどちにて、<choice><corr xml:id="corr_010" type="erratum" source="#前 #国"><ruby><rb>絶</rb><rt>た</rt></ruby>えず</corr><sic>たゝす</sic></choice><ruby><rb>参</rb><rt>まゐ</rt></ruby>りぬべかめるを、この<ruby><rb>度</rb><rt>たび</rt></ruby>いみじき御<ruby><rb>情</rb><rt>なさけ</rt></ruby>を<ruby><rb>見</rb><rt>み</rt></ruby>えなば、<note>〔女君ガ〕</note>かかりけるものを、と<ruby><rb>思</rb><rt>おも</rt></ruby>ひ<ruby><rb>知</rb><rt>し</rt></ruby>りなば、いとかうのみも思ひ<ruby><rb>惑</rb><rt>まど</rt></ruby>はじ</said>、<said aloud="false" who="#帝">げに、<persName corresp="#女君">人</persName>のほど、<ruby><rb>方々</rb><rt>かたがた</rt></ruby>にいとやんごとなし</said>、<said aloud="false" who="#帝">また、<ruby><rb>譲</rb><rt>ゆづ</rt></ruby>る<ruby><rb>方</rb><rt>かた</rt></ruby>なく<note>〔督の君ノ〕</note>うしろめたさに<ruby><rb>立</rb><rt>た</rt></ruby>ち<ruby><rb>添</rb><rt>そ</rt></ruby>ひ、かくまでも<ruby><rb>立</rb><rt>た</rt></ruby>ち<ruby><rb>出</rb><rt>い</rt></ruby>でためるを、<ruby><rb>我</rb><rt>（わ）</rt></ruby>がありつきたる<ruby><rb>方</rb><rt>かた</rt></ruby>にだにあらず、<choice><corr xml:id="corr_011" type="erratum" source="#実 #国イ">はた</corr><sic>かた</sic></choice>、かかるおほぞうの<ruby><rb>行</rb><rt>ゆ</rt></ruby>く<ruby><rb>手</rb><rt>て</rt></ruby>、げに思ひ<ruby><rb>惑</rb><rt>まど</rt></ruby>ひたるさま、いとことわりに心<ruby><rb>苦</rb><rt>ぐる</rt></ruby>しきを、<note>〔女君ニ〕</note><ruby><rb>憂</rb><rt>う</rt></ruby>し、つらし、と思ひ<ruby><rb>果</rb><rt>は</rt></ruby>てられては、<ruby><rb>一時</rb><rt>（ひととき）</rt></ruby>の心地こそゆくとも、ながらへての身の<ruby><rb>嘆</rb><rt>なげ</rt></ruby>きはまさる<ruby><rb>端</rb><rt>つま</rt></ruby>とこそならめ、<note>〔女君ガ〕</note>いかがはせむ、<ruby><rb>言</rb><rt>い</rt></ruby>ふかひなし、と思ひなるべき気<ruby><rb>色</rb><rt>しき</rt></ruby>にもあらざめり、そもことわり</said>、<said aloud="false" who="#帝">この<ruby><rb>瀬</rb><rt>せ</rt></ruby>をいみじう<ruby><rb>情</rb><rt>なさけ</rt></ruby>あるものとだに思ひ<ruby><rb>知</rb><rt>し</rt></ruby>られなば、いつもいつも<ruby><rb>自</rb><rt>おの</rt></ruby>づから、かくわりなからぬ<choice><corr xml:id="corr_012" type="erratum" source="#前"><ruby><rb>瀬</rb><rt>せ</rt></ruby></corr><sic>はを</sic></choice>もありなん</said>、など、<ruby><rb>方々</rb><rt>かたがた</rt></ruby><pb n="26ウ" facs="#S1_028"/><ruby><rb>思</rb><rt>おぼ</rt></ruby>し<ruby><rb>忍</rb><rt>しの</rt></ruby>びて、いとやはらかになまめかしくもてなさせ給ひて、あながちになごめて、ただ<note>〔女君ニ〕</note>うち<ruby><rb>添</rb><rt>そ</rt></ruby>ひ<ruby><rb>臥</rb><rt>ふ</rt></ruby>い給ひて、わざとならねど<ruby><rb>衣</rb><rt>ころも</rt></ruby>ばかりは<ruby><rb>引</rb><rt>ひ</rt></ruby>き<ruby><rb>交</rb><rt>か</rt></ruby>はさせ給ひたるに、<note>〔女君ガ〕</note>いみじう心<ruby><rb>強</rb><rt>づよ</rt></ruby>うひきくくまれたる<ruby><rb>単</rb><rt>ひとへ</rt></ruby>の<choice><corr xml:id="corr_013" type="erratum" source="#前"><ruby><rb>関</rb><rt>せき</rt></ruby></corr><sic>をき</sic></choice>を、<ruby><rb>引</rb><rt>ひ</rt></ruby>きほころばされたる<ruby><rb>絶</rb><rt>た</rt></ruby>え<ruby><rb>間</rb><rt>ま</rt></ruby>より、ほのかなる身なりなど、つぶつぶとまろにうつくしうおぼえて、かばかりも<ruby><rb>近</rb><rt>ちか</rt></ruby>きけはひ、ありさまは、<ruby><rb>立</rb><rt>た</rt></ruby>ち<ruby><rb>離</rb><rt>はな</rt></ruby>れ見し<ruby><rb>火</rb><rt>ほ</rt></ruby><ruby><rb>影</rb><rt>かげ</rt></ruby>にこよなう<ruby><rb>立</rb><rt>た</rt></ruby>ちまさりて、<ruby><rb>言</rb><rt>い</rt></ruby>ひ<ruby><rb>知</rb><rt>し</rt></ruby>らずなつかしうらうたうぞあるや。</s></p>
+      <p n="27"><s>さるは、<note>〔女君ニハ〕</note><said aloud="false" who="#女君">いささか<ruby><rb>引</rb><rt>ひ</rt></ruby>きつくろひ、世の<ruby><rb>常</rb><rt>つね</rt></ruby>なるありさまにて御覧ぜられん</said>、とはおぼえず、<said aloud="false" who="#女君">いかならん<ruby><rb>憂</rb><rt>う</rt></ruby>き<ruby><rb>気</rb><rt>け</rt></ruby><ruby><rb>色</rb><rt>しき</rt></ruby>も御覧ぜられて、うとまし、と<ruby><rb>思</rb><rt>おぼ</rt></ruby>し<ruby><rb>逃</rb><rt>のが</rt></ruby>れ<ruby><rb>立</rb><rt>た</rt></ruby>ち<ruby><rb>離</rb><rt>はな</rt></ruby>れたてまつりてしがな</said>、とのみおぼえ<ruby><rb>給</rb><rt>たま</rt></ruby>へど、<note>〔女君ノ〕</note>人<ruby><rb>柄</rb><rt>がら</rt></ruby>の<ruby><rb>限</rb><rt>かぎ</rt></ruby>りなくのみなりおきにければ、何の<ruby><rb>情</rb><rt>（なさけ）</rt></ruby>もなくひたふるに思ひわびたるしも、<note>〔帝ニハ〕</note>たとへんものなきままに、<said aloud="false" who="#帝">あな<pb n="27オ" facs="#S1_028"/>いみじ</said>、<said aloud="false" who="#帝"><persName corresp="#女君">これ</persName>を心とけて<ruby><rb>見</rb><rt>み</rt></ruby><ruby><rb>慣</rb><rt>な</rt></ruby>れ、うち<ruby><rb>語</rb><rt>かた</rt></ruby>らひ<ruby><rb>明</rb><rt>あ</rt></ruby>かし<ruby><rb>暮</rb><rt>く</rt></ruby>らしけん人、げに、いかばかりの心地しけん</said>、<said aloud="false" who="#帝">これも、あるまじ、<ruby><rb>便</rb><rt>びん</rt></ruby>なし、と世にも<ruby><rb>言</rb><rt>い</rt></ruby>ひ<ruby><rb>謗</rb><rt>そし</rt></ruby>り、人も<ruby><rb>嫉</rb><rt>そね</rt></ruby>み<ruby><rb>言</rb><rt>い</rt></ruby>はば、<ruby><rb>国</rb><rt>くに</rt></ruby>の<ruby><rb>位</rb><rt>くらゐ</rt></ruby>を捨て、ただ、心のどかに心をゆかせて、<ruby><rb>起</rb><rt>お</rt></ruby>き<ruby><rb>臥</rb><rt>ふ</rt></ruby>し<ruby><rb>契</rb><rt>（ちぎ）</rt></ruby>り<ruby><rb>語</rb><rt>かた</rt></ruby>らひてあらんに<ruby><rb>増</rb><rt>ま</rt></ruby>すうれしさ、ありなんや</said>、とのみ<ruby><rb>思</rb><rt>おぼ</rt></ruby>しめさるるままに、我も<ruby><rb>涙</rb><rt>なみだ</rt></ruby>をえとどめさせ給はず、かきくらされ給ひて、<said aloud="true" who="#帝">「<persName corresp="#宮中将"><ruby><rb>源</rb><rt>（げん）</rt></ruby><ruby><rb>宰</rb><rt>さい</rt></ruby><ruby><rb>相</rb><rt>（しやうの）</rt></ruby>中将</persName>の<ruby><rb>琵琶</rb><rt>びは</rt></ruby>の<ruby><rb>音</rb><rt>ね</rt></ruby>のこと<ruby><rb>奏</rb><rt>そう</rt></ruby>し<ruby><rb>出</rb><rt>い</rt></ruby>でたりし秋の<ruby><rb>夕</rb><rt>（ゆふべ）</rt></ruby>より、いとわざとなりにし心を、やがて<persName corresp="#女君父">入道のおとど</persName>の<ruby><rb>聞</rb><rt>き</rt></ruby>き<ruby><rb>入</rb><rt>い</rt></ruby>れず、<persName corresp="#故関白"><ruby><rb>故</rb><rt>こ</rt></ruby>おとど</persName>にゆるし<ruby><rb>放</rb><rt>はな</rt></ruby>ちてしを、<ruby><rb>年頃</rb><rt>としごろ</rt></ruby>、<ruby><rb>妬</rb><rt>ねた</rt></ruby>うもくちをしくも心にかかりて<ruby><rb>忘</rb><rt>わす</rt></ruby>るる時なかりしに、<persName corresp="#故関白">おとど</persName><ruby><rb>亡</rb><rt>な</rt></ruby>くなりて、<ruby><rb>未</rb><rt>いま</rt></ruby>だに<choice><corr xml:id="corr_014" type="omission" source="#前 #国イ">さる<ruby><rb>方</rb><rt>かた</rt></ruby></corr><sic>さるかた</sic></choice>につけて<ruby><rb>浅</rb><rt>あさ</rt></ruby>くもてなさじ、と思ひ<ruby><rb>寄</rb><rt>よ</rt></ruby>り、<note>〔女君ヲ〕</note><ruby><rb>内</rb><rt>ない</rt></ruby><ruby><rb>侍</rb><rt>しの</rt></ruby><ruby><rb>督</rb><rt>かみ</rt></ruby>に、と心ざししに、あながちにかけ<ruby><rb>離</rb><rt>はな</rt></ruby>れ、<persName corresp="#督の君">人</persName>に<ruby><rb>譲</rb><rt>ゆづ</rt></ruby>り<ruby><rb>逃</rb><rt>のが</rt></ruby>れ給ひにしを、いみじう<pb n="27ウ" facs="#S1_029"/><ruby><rb>恨</rb><rt>うら</rt></ruby>めし、とは思ひながら、<ruby><rb>草</rb><rt>くさ</rt></ruby>のゆかりこと<ruby><rb>寄</rb><rt>よ</rt></ruby>せて、<ruby><rb>自</rb><rt>おの</rt></ruby>づから<ruby><rb>思</rb><rt>おも</rt></ruby>ふ心の<ruby><rb>片端</rb><rt>かたはし</rt></ruby>をも<ruby><rb>聞</rb><rt>き</rt></ruby>こえ<ruby><rb>知</rb><rt>し</rt></ruby>らする風の<ruby><rb>紛</rb><rt>まぎ</rt></ruby>れもやある、と、<ruby><rb>似</rb><rt>に</rt></ruby>げなからぬことに<ruby><rb>思</rb><rt>おも</rt></ruby>ひなして、もしやもしや、とほのめきわたるに、ことのほかなる気<ruby><rb>色</rb><rt>しき</rt></ruby>に思ひわび、<persName corresp="#大皇宮">宮</persName>にあながちに申して見し<ruby><rb>火</rb><rt>ほ</rt></ruby><ruby><rb>影</rb><rt>かげ</rt></ruby>より<ruby><rb>堪</rb><rt>た</rt></ruby>へ<ruby><rb>難</rb><rt>がた</rt></ruby>き<ruby><rb>思</rb><rt>おも</rt></ruby>ひまさりて、この日<ruby><rb>頃</rb><rt>ごろ</rt></ruby>は、また人を<ruby><rb>見</rb><rt>（み）</rt></ruby>、<ruby><rb>世</rb><rt>よ</rt></ruby>に<ruby><rb>長</rb><rt>なが</rt></ruby>らへむともおぼえず、<ruby><rb>惚</rb><rt>ほ</rt></ruby>れ<ruby><rb>惚</rb><rt>ぼ</rt></ruby>れしう<ruby><rb>例</rb><rt>れい</rt></ruby>ならぬ<ruby><rb>由</rb><rt>よし</rt></ruby>は、<ruby><rb>自</rb><rt>おの</rt></ruby>づから<ruby><rb>聞</rb><rt>き</rt></ruby>き<ruby><rb>給</rb><rt>たま</rt></ruby>ふらん、<ruby><rb>誰</rb><rt>たれ</rt></ruby><ruby><rb>故</rb><rt>ゆゑ</rt></ruby>にもあらぬを、つゆばかりもあはれ、と<ruby><rb>思</rb><rt>おぼ</rt></ruby>し<ruby><rb>知</rb><rt>し</rt></ruby>る気色もなきが、<ruby><rb>憂</rb><rt>う</rt></ruby>くあさましきこと」</said>と、<ruby><rb>泣</rb><rt>な</rt></ruby>く<ruby><rb>泣</rb><rt>な</rt></ruby>くのたまはする御気<ruby><rb>色</rb><rt>しき</rt></ruby>の、あはれげになまめかせ給へることは、いと<ruby><rb>気</rb><rt>け</rt></ruby><ruby><rb>高</rb><rt>だか</rt></ruby>くもの<ruby><rb>深</rb><rt>ふか</rt></ruby>けれど、</s></p>
+      <p n="28"><s><note>〔女君ハ〕</note>つゆのことわりも<choice><corr xml:id="corr_015" type="omission" source="#前"><ruby><rb>知</rb><rt>し</rt></ruby>られず、<ruby><rb>過</rb><rt>す</rt></ruby>ぎにし</corr><sic>しられすきにし</sic></choice>御<ruby><rb>影</rb><rt>かげ</rt></ruby><note>〔＝故関白〕</note>もいとほしく、いとかくあはつけくて、かばかりも御<ruby><rb>覧</rb><rt>らん</rt></ruby>ぜらるる、いと<ruby><rb>世</rb><rt>よ</rt></ruby>に<ruby><rb>例</rb><rt>ためし</rt></ruby>ない心<ruby><rb>地</rb><rt>ち</rt></ruby><pb n="28オ" facs="#S1_029"/>するに、<said aloud="false" who="#女君"><choice><corr xml:id="corr_016" type="erratum" source="#前 #国イ"><ruby><rb>内々</rb><rt>うちうち</rt></ruby></corr><sic>こち〳〵</sic></choice>の<ruby><rb>曇</rb><rt>くも</rt></ruby>りなさは<ruby><rb>知</rb><rt>し</rt></ruby>らず、かばかりもおはしますはやがて<ruby><rb>流</rb><rt>なが</rt></ruby>れての<ruby><rb>濡</rb><rt>ぬ</rt></ruby>れ<ruby><rb>衣</rb><rt>（ぎぬ）</rt></ruby>となりなんずること</said>、と<ruby><rb>思</rb><rt>おも</rt></ruby>ふに、なべての世の人<ruby><rb>聞</rb><rt>ぎ</rt></ruby>きなどまでもただ<ruby><rb>今</rb><rt>いま</rt></ruby>はおぼえず、<persName corresp="#男君">内のおとど</persName>に、あな、<ruby><rb>思</rb><rt>おも</rt></ruby>はず、とうち<ruby><rb>聞</rb><rt>き</rt></ruby>きつけられたらん<ruby><rb>恥</rb><rt>は</rt></ruby>づかしさ、<ruby><rb>苦</rb><rt>くる</rt></ruby>しさに、<said aloud="false" who="#女君"><ruby><rb>帳</rb><rt>（ちやう）</rt></ruby>のうちに人のけはひはしきかし</said>、<said aloud="false" who="#女君">かかりける御たばかりごとを思ひも<ruby><rb>寄</rb><rt>よ</rt></ruby>らず、いみじうのたまふとも<ruby><rb>参</rb><rt>まゐ</rt></ruby>らずこそあるべかりけれ</said>、と我が心のくやしう<ruby><rb>妬</rb><rt>ねた</rt></ruby>きに、<ruby><rb>声</rb><rt>こゑ</rt></ruby>も<choice><corr xml:id="corr_017" type="erratum" source="#前 #実 #国イ"><ruby><rb>立</rb><rt>た</rt></ruby>てつ</corr><sic>たてす</sic></choice>ばかりの心地するを、<said aloud="true" who="#帝">「<s>さりとも<ruby><rb>思</rb><rt>おぼ</rt></ruby>し<ruby><rb>知</rb><rt>し</rt></ruby>りなんを、かばかりにてはいみじうとも<ruby><rb>我</rb><rt>わ</rt></ruby>が心なる<choice><corr xml:id="corr_018" type="omission" source="#前 #実">べきこと</corr><sic>へこと</sic></choice>をわりなく<ruby><rb>忍</rb><rt>しの</rt></ruby>びつつ、かばかり<ruby><rb>情</rb><rt>なさけ</rt></ruby>あるもてなしを、いよいよいみじと<ruby><rb>思</rb><rt>おぼ</rt></ruby>しためれば、すべてあいなく。</s><s>いみじ、とも、あはれあり、<ruby><rb>情</rb><rt>なさけ</rt></ruby>あり、と<ruby><rb>思</rb><rt>おぼ</rt></ruby>さるべきにもあらざめり。</s>さりとならば、ひたふるに我が心をやら<pb n="28ウ" facs="#S1_030"/>むに、まことは<ruby><rb>何</rb><rt>なに</rt></ruby>のつつましかるべきぞ」</said>と、<ruby><rb>荒</rb><rt>あら</rt></ruby><ruby><rb>立</rb><rt>だ</rt></ruby>たせ給ふに、<note>〔女君ハ〕</note>やうやう<ruby><rb>生</rb><rt>い</rt></ruby>き<ruby><rb>出</rb><rt>い</rt></ruby>でつる<ruby><rb>命</rb><rt>いのち</rt></ruby><ruby><rb>絶</rb><rt>た</rt></ruby>えぬる心地して、この<ruby><rb>頃</rb><rt>ごろ</rt></ruby>のしだり<ruby><rb>柳</rb><rt>やなぎ</rt></ruby>の風に<ruby><rb>乱</rb><rt>みだ</rt></ruby>るるやうにて、さすがにいと<ruby><rb>執</rb><rt>しふ</rt></ruby><ruby><rb>念</rb><rt>ね</rt></ruby>くて、<ruby><rb>靡</rb><rt>なび</rt></ruby>くべくもあらず、</s></p>
+      <p n="29"><s><note>〔帝ハ〕</note><said aloud="false" who="#帝">めづらかにあさまし</said>、と、まことに<ruby><rb>妬</rb><rt>ねた</rt></ruby>く<ruby><rb>思</rb><rt>おぼ</rt></ruby>さるるに、<note>〔女君ガ〕</note>からうして、<said aloud="true" who="#女君">「<s>思ひ<ruby><rb>知</rb><rt>し</rt></ruby>らぬには侍らぬに、<ruby><rb>昔</rb><rt>むかし</rt></ruby>ながらの身ならましかば、かばかりも<ruby><rb>思</rb><rt>おも</rt></ruby>ひかけぬに御<ruby><rb>覧</rb><rt>らん</rt></ruby>ぜられましや、と<ruby><rb>思</rb><rt>おも</rt></ruby>ひ侍る<ruby><rb>涙</rb><rt>なみだ</rt></ruby>ばかりのどめがたきに、<ruby><rb>急</rb><rt>せ</rt></ruby>かれ侍るほどなさも心<ruby><rb>憂</rb><rt>う</rt></ruby>く。</s>いかばかりの<ruby><rb>岩</rb><rt>いは</rt></ruby>木ならば、かう思ひ<ruby><rb>知</rb><rt>し</rt></ruby>り<ruby><rb>聞</rb><rt>き</rt></ruby>こえさせぬやうは」</said>と、<ruby><rb>慰</rb><rt>なぐさ</rt></ruby>め<ruby><rb>出</rb><rt>い</rt></ruby>でたる<ruby><rb>言</rb><rt>こと</rt></ruby>の<ruby><rb>葉</rb><rt>は</rt></ruby>に、<note>〔帝ハ〕</note>いみじう心<ruby><rb>苦</rb><rt>ぐる</rt></ruby>しく<ruby><rb>思</rb><rt>おぼ</rt></ruby>しなられて、<said aloud="true" who="#帝">「さだに<ruby><rb>思</rb><rt>おぼ</rt></ruby>し<ruby><rb>知</rb><rt>し</rt></ruby>らば、それにかへつる命にて<ruby><rb>痴</rb><rt>し</rt></ruby>れ<ruby><rb>痴</rb><rt>じ</rt></ruby>れしき名をも<ruby><rb>流</rb><rt>なが</rt></ruby>しつべしや」</said>と、うちゆるべさせ給ふに、<note>〔女君ガ〕</note><ruby><rb>我</rb><rt>わ</rt></ruby>が心をもあながちにこしらへて、<ruby><rb>尽</rb><rt>つ</rt></ruby>きせず<ruby><rb>恨</rb><rt>うら</rt></ruby>み<pb n="29オ" facs="#S1_030"/>つづけさせ<ruby><rb>給</rb><rt>たま</rt></ruby>ふ御<ruby><rb>答</rb><rt>こた</rt></ruby>へなども<ruby><rb>言</rb><rt>い</rt></ruby>ひ<ruby><rb>出</rb><rt>い</rt></ruby>でたる、<note>〔帝ニハ〕</note>いみじく、まだ<ruby><rb>知</rb><rt>し</rt></ruby>らずらうたく<ruby><rb>思</rb><rt>おぼ</rt></ruby>しめさるるに、<ruby><rb>後</rb><rt>のち</rt></ruby><ruby><rb>瀬</rb><rt>せ</rt></ruby>の山をたのみ、<ruby><rb>契</rb><rt>（ちぎ）</rt></ruby>り<ruby><rb>語</rb><rt>かた</rt></ruby>らはせ給ひつつ、いとかく、人<note>〔＝女君〕</note>のゆくりなく、と<ruby><rb>聞</rb><rt>き</rt></ruby>きおどろくまじく、御心<choice><corr xml:id="corr_019" type="omission" source="#前">をものどめて</corr><sic>をもとめて</sic></choice>、<said aloud="true" who="#帝">「<s>さはれ、世にあるまじきこと、と<ruby><rb>謗</rb><rt>そし</rt></ruby>り<ruby><rb>深</rb><rt>ふか</rt></ruby>く、<persName corresp="#男君">内のおとど</persName>も<ruby><rb>便</rb><rt>びん</rt></ruby>なげに思ひたらば、かう<choice><corr xml:id="corr_020" type="erratum" source="#前 #竹 #狩">ところせからず</corr><sic>所をからす</sic></choice>心やすきさまにて、また人をも<choice><corr xml:id="corr_021" type="excess" source="#前"><ruby><rb>並</rb><rt>なら</rt></ruby>べず</corr><sic>ならへすは</sic></choice>、<ruby><rb>起</rb><rt>お</rt></ruby>き<ruby><rb>臥</rb><rt>ふ</rt></ruby>し見<ruby><rb>慣</rb><rt>な</rt></ruby>れんに<ruby><rb>増</rb><rt>ま</rt></ruby>すことはあらじ、となん思ひなりにたる。</s>これに<ruby><rb>懲</rb><rt>こ</rt></ruby>り給ふとて、内などに<ruby><rb>居</rb><rt>ゐ</rt></ruby>ること<ruby><rb>難</rb><rt>かた</rt></ruby>くなり給ひたらば、ただ<ruby><rb>今</rb><rt>こ</rt></ruby><ruby><rb>年</rb><rt>とし</rt></ruby>のうちに、この<ruby><rb>位</rb><rt>くらゐ</rt></ruby>をも捨て、<ruby><rb>八重</rb><rt>やへ</rt></ruby><ruby><rb>立</rb><rt>た</rt></ruby>つ山のなかを<ruby><rb>分</rb><rt>わ</rt></ruby>けても、かならず<ruby><rb>思</rb><rt>おも</rt></ruby>ふ<ruby><rb>本</rb><rt>ほ</rt></ruby><ruby><rb>意</rb><rt>い</rt></ruby>かなひてなん<ruby><rb>止</rb><rt>や</rt></ruby>むべき、いみじく<ruby><rb>思</rb><rt>おも</rt></ruby>ふさまに<ruby><rb>定</rb><rt>さだ</rt></ruby>まり<ruby><rb>果</rb><rt>は</rt></ruby>て給ひぬとも、それをさて<ruby><rb>聞</rb><rt>き</rt></ruby>くべきにもあらず、人の<ruby><rb>見</rb><rt>み</rt></ruby><ruby><rb>聞</rb><rt>き</rt></ruby>かんところなどもよろしく<ruby><rb>辿</rb><rt>たど</rt></ruby>るべきわざにもあらざり、とすべて<pb n="29ウ" facs="#S1_031"/><ruby><rb>現</rb><rt>うつし</rt></ruby>心も<choice><corr xml:id="corr_022" type="erratum" source="#前">あるまじければ</corr><sic>あるましそれは</sic></choice>、<ruby><rb>我</rb><rt>われ</rt></ruby>も人もいたづらになるべかりけることのさまかな、となんおぼゆる」</said>と、<ruby><rb>言</rb><rt>い</rt></ruby>ひ<ruby><rb>知</rb><rt>し</rt></ruby>らぬことどもをのたまはするほどに、<said aloud="false" who="#女君"><ruby><rb>春</rb><rt>はる</rt></ruby>の<ruby><rb>夜</rb><rt>（よ）</rt></ruby>ははかなく<ruby><rb>明</rb><rt>あ</rt></ruby>けぬらんかし</said>、とおぼゆるに、<said aloud="true" who="#女君">「人いかに思ひ侍らん、かばかりは、いつもいつも、あなたにていとよく<ruby><rb>聞</rb><rt>き</rt></ruby>こえさせ侍りぬべきを」</said>と<ruby><rb>言</rb><rt>い</rt></ruby>ひ<ruby><rb>出</rb><rt>い</rt></ruby>づるを、<note>〔帝ニハ〕</note>まことにいと思ひ<ruby><rb>入</rb><rt>い</rt></ruby>りけるも、<ruby><rb>少</rb><rt>すこ</rt></ruby>しはげにことわりなれば、<said aloud="true" who="#帝">「いとようこそあまり心やすき御<ruby><rb>文字</rb><rt>もじ</rt></ruby>づかひなれ、かばかりいみじく<ruby><rb>従</rb><rt>したが</rt></ruby>ひ<ruby><rb>聞</rb><rt>き</rt></ruby>こえたる心の<ruby><rb>痴</rb><rt>し</rt></ruby>れ<ruby><rb>痴</rb><rt>じ</rt></ruby>れしさを<ruby><rb>思</rb><rt>おぼ</rt></ruby>し<ruby><rb>知</rb><rt>し</rt></ruby>らぬものならば」</said>と、よろづにおそろしげに<ruby><rb>誓</rb><rt>ちか</rt></ruby>ひ<ruby><rb>聞</rb><rt>き</rt></ruby>かせ給ひつつ、<said aloud="false" who="#帝"><ruby><rb>今</rb><rt>こ</rt></ruby><ruby><rb>宵</rb><rt>よひ</rt></ruby>は中宮のぼらせ給ふべき<ruby><rb>夜</rb><rt>（よ）</rt></ruby>なるに、人もいかにあやしとたづね<ruby><rb>思</rb><rt>おも</rt></ruby>ふらん</said>、<said aloud="false" who="#帝"><ruby><rb>我</rb><rt>わ</rt></ruby>が御身のまぎれ<ruby><rb>難</rb><rt>がた</rt></ruby>くところせくなり<ruby><rb>初</rb><rt>そ</rt></ruby>め給ひけんも、この人<ruby><rb>故</rb><rt>ゆゑ</rt></ruby>はくやしくもいとはしくも</said><ruby><rb>思</rb><rt>おぼ</rt></ruby>しなられさせ給ひつつ、<ruby><rb>明日</rb><rt>あす</rt></ruby>は<ruby><rb>逢</rb><rt>あ</rt></ruby>ふ<ruby><rb>瀬</rb><rt>せ</rt></ruby>、とた<pb n="30オ" facs="#S1_031"/>のむべくも<choice><corr xml:id="corr_023" type="excess" source="#前 #国 #静">あらざめる</corr><sic>あらさらめる</sic></choice>人の気<ruby><rb>色</rb><rt>しき</rt></ruby>に、<choice><corr xml:id="corr_024" type="erratum" source="#前 #狩 #静">ただ</corr><sic>たえ</sic></choice>、<ruby><rb>我</rb><rt>わ</rt></ruby>が<ruby><rb>情</rb><rt>なさけ</rt></ruby>ばかりを<ruby><rb>尽</rb><rt>つ</rt></ruby>くし<ruby><rb>知</rb><rt>し</rt></ruby>らせ給ふ。</s><s><said aloud="false" who="#帝">さりとも<ruby><rb>思</rb><rt>おも</rt></ruby>ひ<ruby><rb>知</rb><rt>し</rt></ruby>らずはあらじかし</said>、と<ruby><rb>思</rb><rt>おぼ</rt></ruby>しめす。</s></p>
+      <p n="30"><s><ruby><rb>志</rb><rt>し</rt></ruby><ruby><rb>賀</rb><rt>が</rt></ruby>の<ruby><rb>浦</rb><rt>うら</rt></ruby>に御<ruby><rb>命</rb><rt>いのち</rt></ruby>を<choice><corr xml:id="corr_025" type="erratum" source="意改">かけて</corr><sic>かけしく</sic></choice><ruby><rb>立</rb><rt>た</rt></ruby>ち<ruby><rb>出</rb><rt>い</rt></ruby>でさせ給ふべき<ruby><rb>浦</rb><rt>うら</rt></ruby>もなし。</s><s><said aloud="true" who="#帝"><l><s><ruby><rb>後</rb><rt>のち</rt></ruby>にまたなかれ<ruby><rb>逢</rb><rt>あ</rt></ruby>ふ<ruby><rb>瀬</rb><rt>せ</rt></ruby>のたのまずはなみだの<ruby><rb>泡</rb><rt>あわ</rt></ruby>と<ruby><rb>消</rb><rt>き</rt></ruby>えぬべき<ruby><rb>身</rb><rt>（み）</rt></ruby>を</s></l></said>まことにかきくらさせ<ruby><rb>給</rb><rt>たま</rt></ruby>へる御気<ruby><rb>色</rb><rt>しき</rt></ruby>の、心<ruby><rb>深</rb><rt>ふか</rt></ruby>くなまめかせたまへる御さまの、いとなべてならず<ruby><rb>艶</rb><rt>えん</rt></ruby>に<ruby><rb>限</rb><rt>かぎ</rt></ruby>りなくぞ、おはしますや。</s><s><note>〔女君ハ〕</note><said aloud="false" who="#女君"><ruby><rb>立</rb><rt>た</rt></ruby>ち<ruby><rb>退</rb><rt>の</rt></ruby>かせ<choice><corr xml:id="corr_026" type="omission" source="#前 #国イ"><ruby><rb>給</rb><rt>たま</rt></ruby>ふ</corr><sic>たふ</sic></choice>べきなめり</said>、と<ruby><rb>見</rb><rt>み</rt></ruby>え<ruby><rb>給</rb><rt>たま</rt></ruby>ふに、<ruby><rb>今</rb><rt>いま</rt></ruby>ぞ、<ruby><rb>現</rb><rt>うつし</rt></ruby>心<ruby><rb>出</rb><rt>い</rt></ruby>で<ruby><rb>来</rb><rt>く</rt></ruby>る心地する。</s><s><said aloud="true" who="#女君"><l><s>なみだのみなかれ<ruby><rb>逢</rb><rt>あ</rt></ruby>ふ<ruby><rb>瀬</rb><rt>せ</rt></ruby>はいつとてもうきにうき<ruby><rb>添</rb><rt>そ</rt></ruby>ふ名をやながさん</s></l></said>と、いみじくうち<ruby><rb>嘆</rb><rt>なげ</rt></ruby>きたるけはひの、<note>〔帝ニハ〕</note>身にしむばかり<ruby><rb>思</rb><rt>おぼ</rt></ruby>さるるに、<ruby><rb>別</rb><rt>わか</rt></ruby>れ出でさせ給ふべき<ruby><rb>方</rb><rt>かた</rt></ruby>もなく、<said aloud="true" who="#帝">「<persName corresp="#男君">内のおとど</persName>に<pb n="30ウ" facs="#S1_032"/><ruby><rb>靡</rb><rt>なび</rt></ruby>き<ruby><rb>果</rb><rt>は</rt></ruby>てなば、いみじく<ruby><rb>痴</rb><rt>し</rt></ruby>れてすかされし人ありき、とだに<ruby><rb>思</rb><rt>おぼ</rt></ruby>し<ruby><rb>出</rb><rt>い</rt></ruby>でじものを」</said>と<ruby><rb>恨</rb><rt>うら</rt></ruby>みさせ給ふに、<said aloud="true" who="#女君">「<ruby><rb>我</rb><rt>わ</rt></ruby>が<ruby><rb>大君</rb><rt>おほきみ</rt></ruby>の」</said>と<ruby><rb>答</rb><rt>いら</rt></ruby>へ<ruby><rb>聞</rb><rt>き</rt></ruby>こえさせて、<persName corresp="#男君">内のおとど</persName>の<ruby><rb>面影</rb><rt>おもかげ</rt></ruby>は、ただ<ruby><rb>今</rb><rt>いま</rt></ruby>もこのわたりに<ruby><rb>立</rb><rt>た</rt></ruby>ち<ruby><rb>添</rb><rt>そ</rt></ruby>ひて見ん心<ruby><rb>地</rb><rt>ち</rt></ruby>のみして、<said aloud="false" who="#女君">そらおそろしくむつかしく思ひやる心は<ruby><rb>夢</rb><rt>ゆめ</rt></ruby>にもや見ゆらん</said>、と<ruby><rb>思</rb><rt>おも</rt></ruby>ふさへぞ、わびしきや。</s><s><note>〔帝ハ〕</note>返す返す、<said aloud="true" who="#帝">「<ruby><rb>明日</rb><rt>あす</rt></ruby>の<ruby><rb>暮</rb><rt>くれ</rt></ruby>をただかやうに」</said>と、のたまはせもやらず、ただ<ruby><rb>扇</rb><rt>あふぎ</rt></ruby>ばかりを<ruby><rb>形</rb><rt>かた</rt></ruby>見にとらせ給ひて、ゆるさせ給ふほど、<ruby><rb>言</rb><rt>い</rt></ruby>へば世のつねなり。</s></p>
+      <p n="31"><s><said aloud="true" who="#帝">「<ruby><rb>帰</rb><rt>かへ</rt></ruby>り給はんを見てこそ」</said>とて、とみにも<ruby><rb>退</rb><rt>の</rt></ruby>かせ給はねど、<note>〔女君ハ〕</note>ただ<ruby><rb>逃</rb><rt>のが</rt></ruby>れ<ruby><rb>出</rb><rt>い</rt></ruby>づるうれしさに、また心地も<ruby><rb>惑</rb><rt>まど</rt></ruby>ふばかりおぼえて、<said aloud="false" who="#帝"><ruby><rb>今</rb><rt>いま</rt></ruby>だに<ruby><rb>疾</rb><rt>と</rt></ruby>くこの<ruby><rb>憂</rb><rt>う</rt></ruby>き<ruby><rb>瀬</rb><rt>せ</rt></ruby>を<ruby><rb>離</rb><rt>はな</rt></ruby>れなん</said>、と<ruby><rb>思</rb><rt>おぼ</rt></ruby>せば、いとやをら<ruby><rb>出</rb><rt>い</rt></ruby>で給ふに、やがて<ruby><rb>立</rb><rt>た</rt></ruby>ち<ruby><rb>添</rb><rt>そ</rt></ruby>ひて見<ruby><rb>送</rb><rt>おく</rt></ruby>らせ給へば、二<ruby><rb>間</rb><rt>ま</rt></ruby>ばかり<ruby><rb>隔</rb><rt>へだ</rt></ruby>ててぞ、御<ruby><rb>供</rb><rt>とも</rt></ruby>の人々、<ruby><rb>各々</rb><rt>おのおの</rt></ruby>うち<ruby><rb>臥</rb><rt>ふ</rt></ruby>しつつ、<ruby><rb>有明</rb><rt>ありあけ</rt></ruby>の月の<ruby><rb>明</rb><rt>あ</rt></ruby>け<ruby><rb>方</rb><rt>がた</rt></ruby>になり<pb n="31オ" facs="#S1_032"/>にける<ruby><rb>霞</rb><rt>かすみ</rt></ruby>にも<ruby><rb>障</rb><rt>さは</rt></ruby>らず、さやかにさし入りたる<ruby><rb>影</rb><rt>かげ</rt></ruby>に、<ruby><rb>打</rb><rt>う</rt></ruby>ちたる御<ruby><rb>衣</rb><rt>ぞ</rt></ruby>を<ruby><rb>上</rb><rt>うへ</rt></ruby>に<ruby><rb>着</rb><rt>き</rt></ruby><ruby><rb>給</rb><rt>たま</rt></ruby>ひたるに、<ruby><rb>隙</rb><rt>ひま</rt></ruby>なくかかれる<ruby><rb>髪</rb><rt>かみ</rt></ruby>のつやもひとへに<ruby><rb>輝</rb><rt>かかや</rt></ruby>きあひたる御<ruby><rb>頭</rb><rt>かしら</rt></ruby>つき、<ruby><rb>様体</rb><rt>やうだい</rt></ruby>、<ruby><rb>扇</rb><rt>あふぎ</rt></ruby>さし<ruby><rb>隠</rb><rt>かく</rt></ruby>し<ruby><rb>給</rb><rt>たま</rt></ruby>へるさまなど、ただかきまぜのよろしきだに、色<ruby><rb>濃</rb><rt>こ</rt></ruby>き<ruby><rb>打</rb><rt>うち</rt></ruby><ruby><rb>目</rb><rt>め</rt></ruby>にはもてはやさるる月<ruby><rb>影</rb><rt>かげ</rt></ruby>はをかしう見ゆるを、まいてあまりゆゆしくこの世のものとぞ<ruby><rb>見</rb><rt>み</rt></ruby>えぬや。</s><s>よきほどにゐざり<ruby><rb>出</rb><rt>い</rt></ruby>で給ひぬるを、<ruby><rb>影</rb><rt>かげ</rt></ruby>の<ruby><rb>方</rb><rt>かた</rt></ruby>に<ruby><rb>引</rb><rt>ひ</rt></ruby>きとどめさせ<ruby><rb>給</rb><rt>たま</rt></ruby>ひてもなほ、<said aloud="true" who="#帝">「いみじのわざや」</said>と御涙を<ruby><rb>尽</rb><rt>つ</rt></ruby>くさせ給ひつつ、<said aloud="true" who="#帝"><l><s>雲の<ruby><rb>上</rb><rt>うへ</rt></ruby>にすみ<ruby><rb>果</rb><rt>は</rt></ruby>つまじき月を見て心のそらになり<ruby><rb>果</rb><rt>は</rt></ruby>つるかな</s></l></said><note>〔女君ハ〕</note>御<ruby><rb>供</rb><rt>とも</rt></ruby>の人々の<ruby><rb>聞</rb><rt>き</rt></ruby>くらんほどもいとわりなく<ruby><rb>苦</rb><rt>くる</rt></ruby>しきに、<ruby><rb>聞</rb><rt>き</rt></ruby>こえさせん<ruby><rb>方</rb><rt>かた</rt></ruby>なけれど、ただ<ruby><rb>疾</rb><rt>と</rt></ruby>く<ruby><rb>逃</rb><rt>のが</rt></ruby>れ<ruby><rb>出</rb><rt>い</rt></ruby>でなん、と<ruby><rb>思</rb><rt>おぼ</rt></ruby>すに、心をのべて、<pb n="31ウ" facs="#S1_033"/><said aloud="true" who="#女君"><l><s>雲<ruby><rb>居</rb><rt>ゐ</rt></ruby>には<ruby><rb>及</rb><rt>およ</rt></ruby>ばざりける身を<ruby><rb>知</rb><rt>し</rt></ruby>ればしばしもすむに<ruby><rb>影</rb><rt>かげ</rt></ruby>ぞまばゆき</s></l></said><ruby><rb>言</rb><rt>い</rt></ruby>ひも<ruby><rb>果</rb><rt>は</rt></ruby>てぬやうにてせめてすべり<ruby><rb>出</rb><rt>い</rt></ruby>で給ひぬる<ruby><rb>名</rb><rt>な</rt></ruby><ruby><rb>残</rb><rt>ご</rt></ruby>り、<note>〔帝ハ〕</note>とばかり見<ruby><rb>送</rb><rt>おく</rt></ruby>らせ給ひて、<said aloud="false" who="#帝">などて、をこがましく</said>、<said aloud="false" who="#帝">かかる<ruby><rb>逢</rb><rt>あ</rt></ruby>ふ<ruby><rb>瀬</rb><rt>せ</rt></ruby>は<ruby><rb>難</rb><rt>かた</rt></ruby>くこそあらめ、あながちに心<ruby><rb>苦</rb><rt>ぐる</rt></ruby>しさを見<ruby><rb>知</rb><rt>し</rt></ruby>りつるぞや</said>、と、くやしくいみじく<ruby><rb>思</rb><rt>おぼ</rt></ruby>さるるに、人<ruby><rb>目</rb><rt>め</rt></ruby><ruby><rb>苦</rb><rt>くる</rt></ruby>しからずは、やがて<ruby><rb>立</rb><rt>た</rt></ruby>ちつづきぬばかりの御心<ruby><rb>地</rb><rt>ち</rt></ruby>ぞ、せさせ給ふ。</s></p>
+      <p n="32"><s><persName corresp="#宣旨の君"><ruby><rb>宣</rb><rt>せん</rt></ruby><ruby><rb>旨</rb><rt>じ</rt></ruby>の君</persName>は、<note>〔女君ノ〕</note>いとほしく心<ruby><rb>苦</rb><rt>ぐる</rt></ruby>しかりつる御気色のいみじくあはれにて、え<ruby><rb>行</rb><rt>ゆ</rt></ruby>きも<ruby><rb>離</rb><rt>はな</rt></ruby>れずこのわたりに<ruby><rb>候</rb><rt>さぶら</rt></ruby>ひ給ひけるを、<note>〔帝ハ〕</note><ruby><rb>起</rb><rt>お</rt></ruby>こさせ給ひて御<ruby><rb>供</rb><rt>とも</rt></ruby>に<ruby><rb>率</rb><rt>ゐ</rt></ruby>ておはします。</s><s><persName corresp="#兵衛の内侍">兵衛の内侍</persName>ばかりにて<ruby><rb>帰</rb><rt>かへ</rt></ruby>らせ給ひて、いとみそかに<ruby><rb>夜</rb><rt>よる</rt></ruby>のおとどに<ruby><rb>入</rb><rt>い</rt></ruby>らせ給ひぬれど、つゆまどろまれさせ給はず、なべてならぬ匂ひばかりは御<ruby><rb>衣</rb><rt>ぞ</rt></ruby>にいと<ruby><rb>深</rb><rt>ふか</rt></ruby>く<ruby><rb>移</rb><rt>うつ</rt></ruby>りにけるを<ruby><rb>名</rb><rt>な</rt></ruby><ruby><rb>残</rb><rt>ご</rt></ruby>りにて、<note>〔女君ノ〕</note><ruby><rb>言</rb><rt>い</rt></ruby>ひ<ruby><rb>知</rb><rt>し</rt></ruby>らずなつかしくあはれなりつるけはひ、あり<pb n="32オ" facs="#S1_033"/>さまの、ただ御身に<ruby><rb>添</rb><rt>そ</rt></ruby>ひたるやうにて、<said aloud="false" who="#帝">さてもあさましう心<ruby><rb>強</rb><rt>つよ</rt></ruby>かりつる人の<ruby><rb>心</rb><rt>こころ</rt></ruby>かな</said>、<said aloud="false" who="#帝">さばかり思ふにては<ruby><rb>後</rb><rt>のち</rt></ruby>の<ruby><rb>逢</rb><rt>あ</rt></ruby>ふ<ruby><rb>瀬</rb><rt>せ</rt></ruby>よにあらせじものを</said>、<said aloud="false" who="#帝">などしつるをこがましさぞ</said>、と<choice><corr xml:id="corr_027" type="excess" source="#前 #狩"><ruby><rb>思</rb><rt>おぼ</rt></ruby>すが</corr><sic>おほせすか</sic></choice>いみじくねたきに、恋しさとりもあへず、<said aloud="false" who="#帝">かくのみおぼえばいかで<ruby><rb>長</rb><rt>なが</rt></ruby>らへやるべきにか</said>、と涙に<ruby><rb>浮</rb><rt>う</rt></ruby>きて<ruby><rb>明</rb><rt>あ</rt></ruby>かさせ給ひつ。</s></p>
+      <p n="33"><s><persName corresp="#女君">女</persName>は、<ruby><rb>登</rb><rt>とう</rt></ruby>花殿に帰り給ひて、<persName corresp="#督の君"><ruby><rb>督</rb><rt>かん</rt></ruby>の君</persName>の御<ruby><rb>方</rb><rt>かた</rt></ruby>にうち<ruby><rb>臥</rb><rt>ふ</rt></ruby>し給ひて、おそろしからん<ruby><rb>夢</rb><rt>ゆめ</rt></ruby>の<ruby><rb>覚</rb><rt>さ</rt></ruby>めたらん心<ruby><rb>地</rb><rt>ち</rt></ruby>して、<said aloud="false" who="#女君"><ruby><rb>今</rb><rt>いま</rt></ruby>も<ruby><rb>現</rb><rt>うつつ</rt></ruby>ともおぼえずぞ、あさましきや</said>、<said aloud="false" who="#女君">かかるたよりに<ruby><rb>言</rb><rt>こと</rt></ruby><ruby><rb>寄</rb><rt>よ</rt></ruby>せてまづ<ruby><rb>参</rb><rt>まゐ</rt></ruby>りたるさまに、世の人、<ruby><rb>聞</rb><rt>き</rt></ruby>き思ひ<ruby><rb>言</rb><rt>い</rt></ruby>はん、<ruby><rb>憂</rb><rt>う</rt></ruby>くあはつけう心<ruby><rb>憂</rb><rt>う</rt></ruby>きを、<ruby><rb>親</rb><rt>おや</rt></ruby>はらからも、<ruby><rb>昔</rb><rt>むかし</rt></ruby>も<ruby><rb>今</rb><rt>いま</rt></ruby>もかかる名をのみ、色を<ruby><rb>変</rb><rt>か</rt></ruby>へつつ<ruby><rb>流</rb><rt>なが</rt></ruby>すよ、と、うち<ruby><rb>聞</rb><rt>き</rt></ruby>き<ruby><rb>思</rb><rt>おぼ</rt></ruby>さん御心どもをはじめ、<ruby><rb>我</rb><rt>わ</rt></ruby>が心のうちこそ、ありがたく<ruby><rb>逃</rb><rt>のが</rt></ruby>れぬるぞかしと<ruby><rb>思</rb><rt>おも</rt></ruby>へ、<persName corresp="#大皇の宮方">かの御<ruby><rb>方</rb><rt>かた</rt></ruby>ざま</persName>より<ruby><rb>言</rb><rt>い</rt></ruby>ひ<ruby><rb>流</rb><rt>なが</rt></ruby>されん、すべき<ruby><rb>方</rb><rt>かた</rt></ruby>あらじ<pb n="32ウ" facs="#S1_034"/>を、<ruby><rb>何</rb><rt>なに</rt></ruby>の<ruby><rb>咎</rb><rt>とが</rt></ruby>をも<ruby><rb>消</rb><rt>け</rt></ruby>ちて<ruby><rb>用</rb><rt>もち</rt></ruby>ゐ<ruby><rb>思</rb><rt>おぼ</rt></ruby>したりし<persName corresp="#故関白"><ruby><rb>亡</rb><rt>な</rt></ruby>き御<ruby><rb>影</rb><rt>かげ</rt></ruby></persName>もいとほしく、<ruby><rb>近</rb><rt>ちか</rt></ruby>きほど、さすがに<choice><corr xml:id="corr_028" type="erratum" source="#前"><ruby><rb>枝</rb><rt>えだ</rt></ruby>々</corr><sic>みたく</sic></choice><ruby><rb>繁</rb><rt>しげ</rt></ruby>くなりまさりて、<ruby><rb>聞</rb><rt>き</rt></ruby>き<ruby><rb>嘆</rb><rt>なげ</rt></ruby>かれんほどのいにしへの<ruby><rb>憂</rb><rt>う</rt></ruby>かりし<ruby><rb>節</rb><rt>ふし</rt></ruby>々にも、これはさし<choice><corr xml:id="corr_029" type="erratum" source="#前 #狩">まさり</corr><sic>まわり</sic></choice>て、<ruby><rb>方</rb><rt>かた</rt></ruby>々<ruby><rb>思</rb><rt>おも</rt></ruby>ふに、なのめならぬおほかたの世のありさまをば思ひも<ruby><rb>寄</rb><rt>よ</rt></ruby>らず、いみじかりつる心地の<ruby><rb>惑</rb><rt>まど</rt></ruby>ひのなかにも、まづ、あないみじ、<persName corresp="#男君">内のおとど</persName>、いかに<ruby><rb>聞</rb><rt>き</rt></ruby>きおぼさん、と、<choice><corr xml:id="corr_030" type="omission" source="#前">うちおぼゆる</corr><sic>うちおほゆ</sic></choice>ことのみ<ruby><rb>先</rb><rt>さき</rt></ruby>に<ruby><rb>立</rb><rt>た</rt></ruby>ちつるも、<ruby><rb>今</rb><rt>いま</rt></ruby><ruby><rb>思</rb><rt>おも</rt></ruby>ふぞ、あやしき</said>、<said aloud="false" who="#女君"><ruby><rb>昔</rb><rt>むかし</rt></ruby>より、世をも<ruby><rb>憂</rb><rt>う</rt></ruby>きものと思ひ<ruby><rb>知</rb><rt>し</rt></ruby>り、<ruby><rb>嘆</rb><rt>なげ</rt></ruby>かしきも、<ruby><rb>誰</rb><rt>たれ</rt></ruby><ruby><rb>故</rb><rt>ゆゑ</rt></ruby>にもあらず、いみじう心づくしにもの思ひわびさせん、と、あやにくに<ruby><rb>結</rb><rt>むす</rt></ruby>びおきけんつらさも、うとましからぬにもあらず</said>、<said aloud="false" who="#女君"><ruby><rb>今</rb><rt>いま</rt></ruby>となりて、はたいとやんごとなく、さばかりおそろしきさまに<ruby><rb>定</rb><rt>さだ</rt></ruby>まり給ひたるを、<ruby><rb>我</rb><rt>われ</rt></ruby>は<ruby><rb>何</rb><rt>なに</rt></ruby>のたのもしげある身の<ruby><rb>際</rb><rt>きは</rt></ruby>にてもあらで、今さ<pb n="33オ" facs="#S1_034"/>らに<ruby><rb>靡</rb><rt>なび</rt></ruby>き<ruby><rb>寄</rb><rt>よ</rt></ruby>り、<ruby><rb>憂</rb><rt>う</rt></ruby>しともつらしとも<choice><corr xml:id="corr_031" type="erratum" source="#前">まだ<ruby><rb>慣</rb><rt>な</rt></ruby>らはぬ</corr><sic>さたならぬ</sic></choice><ruby><rb>方</rb><rt>かた</rt></ruby>の<ruby><rb>恨</rb><rt>うら</rt></ruby>みをさへ<ruby><rb>添</rb><rt>そ</rt></ruby>へて、思ひ<ruby><rb>尽</rb><rt>つ</rt></ruby>くさせん、と、<ruby><rb>結</rb><rt>むす</rt></ruby>びおきける身の<ruby><rb>契</rb><rt>（ちぎ）</rt></ruby>りとならば、おほかたに<ruby><rb>情</rb><rt>なさけ</rt></ruby>々しう<ruby><rb>言</rb><rt>い</rt></ruby>ひ<ruby><rb>交</rb><rt>か</rt></ruby>はし、たのみをかくる<ruby><rb>方</rb><rt>かた</rt></ruby>はありとも、まことにはうち<ruby><rb>解</rb><rt>と</rt></ruby>けじ、と、<ruby><rb>深</rb><rt>ふか</rt></ruby>う<ruby><rb>思</rb><rt>おも</rt></ruby>ひしみし心ながらも、心<ruby><rb>強</rb><rt>づよ</rt></ruby>くのみ思ひ<ruby><rb>離</rb><rt>はな</rt></ruby>るることのみ<ruby><rb>思</rb><rt>おも</rt></ruby>ひしかども、それはただなる時の心のすさびにてこそありけれ、かかることの<ruby><rb>節</rb><rt>ふし</rt></ruby>にはよろづを<ruby><rb>消</rb><rt>け</rt></ruby>ちて、ただ<persName corresp="#男君">かの人</persName>のことこそ、おそろしうもつつましうもなのめならずおぼえつるは、おぼろけならずしみにける心にこそ</said>、と、<ruby><rb>思</rb><rt>おも</rt></ruby>ひ<ruby><rb>知</rb><rt>し</rt></ruby>らるるにさへ、<said aloud="false" who="#女君">なぞ、いとさしもありけるも、<persName corresp="#大皇の宮">かかる人</persName>の御心<ruby><rb>構</rb><rt>がま</rt></ruby>へ、名を<ruby><rb>流</rb><rt>なが</rt></ruby>すべきも、ただ<persName corresp="#男君">かの人</persName>の御ゆかりぞかし</said>、と、いとうとましさはまさるものから、<ruby><rb>思</rb><rt>おも</rt></ruby>ふもものの心地して、<said aloud="false" who="#女君"><note>〔男君ハ〕</note>いかにのたまはんとすらん、<note>〔男君ニ〕</note>いかに<ruby><rb>答</rb><rt>こた</rt></ruby>へやらん</said>、とはさしまじりつつおぼゆる<pb n="33ウ" facs="#S1_035"/>につけても、<said aloud="false" who="#女君">まいて<note>〔帝ニ〕</note><ruby><rb>何</rb><rt>なに</rt></ruby>事に<ruby><rb>乱</rb><rt>みだ</rt></ruby>れ<ruby><rb>押</rb><rt>お</rt></ruby>し<ruby><rb>立</rb><rt>た</rt></ruby>ち<choice><corr xml:id="corr_032" type="erratum" source="意改">給ふ</corr><sic>侍</sic></choice>心地のあらまし、いとどいかにおき所なく、わびしく、<ruby><rb>誰</rb><rt>たれ</rt></ruby>にも<ruby><rb>目</rb><rt>め</rt></ruby>を見あはせず、いかばかりなる心地せまし</said>、<said aloud="false" who="#女君"><note>〔女君〕</note>「いみじき名は<ruby><rb>立</rb><rt>た</rt></ruby>つとも、心のうちには、<ruby><rb>糺</rb><rt>ただす</rt></ruby>の神にもさりとも」、と<ruby><rb>思</rb><rt>おも</rt></ruby>ふに、心<ruby><rb>慰</rb><rt>なぐさ</rt></ruby>むもいとはかなく</said>思ふ、<said aloud="false" who="#女君">さも、人に<ruby><rb>似</rb><rt>に</rt></ruby>ず<ruby><rb>憂</rb><rt>う</rt></ruby>かりける身のありさまかな</said>、と、<ruby><rb>昔</rb><rt>むかし</rt></ruby>より<ruby><rb>今</rb><rt>いま</rt></ruby>をかきくらし、<ruby><rb>明</rb><rt>あ</rt></ruby>けぬれど<ruby><rb>起</rb><rt>お</rt></ruby>き<ruby><rb>上</rb><rt>あ</rt></ruby>がり給はぬを、御気色の<choice><corr xml:id="corr_033" type="omission" source="#前 #狩 #国 #実">いみじう</corr><sic>みしう</sic></choice><ruby><rb>堪</rb><rt>た</rt></ruby>へがたげなるを、<said aloud="false" who="#督の君">いかなれば</said>、と、見たてまつりおどろかれつつ、<persName corresp="#督の君"><ruby><rb>内</rb><rt>ない</rt></ruby><ruby><rb>侍</rb><rt>し</rt></ruby>の<ruby><rb>督</rb><rt>かみ</rt></ruby></persName>もえ<ruby><rb>起</rb><rt>お</rt></ruby>き<ruby><rb>出</rb><rt>い</rt></ruby>で給はぬほどに、<persName corresp="#藤典侍">藤<ruby><rb>典</rb><rt>ないしの</rt></ruby><ruby><rb>侍</rb><rt>すけ</rt></ruby></persName>、御<ruby><rb>使</rb><rt>つか</rt></ruby>ひに<ruby><rb>参</rb><rt>まゐ</rt></ruby>りたり。</s></p>
+      <p n="34"><s><note>〔帝カラ〕</note>さしはへて侍る御<ruby><rb>消息</rb><rt>せうそこ</rt></ruby>のあるもつねのこと、人はあやめぬを、<note>〔女君ハ〕</note><ruby><rb>胸</rb><rt>むね</rt></ruby>うち<ruby><rb>潰</rb><rt>つぶ</rt></ruby>れて、いとどのみ<ruby><rb>沈</rb><rt>しづ</rt></ruby>み<ruby><rb>入</rb><rt>い</rt></ruby>られ<ruby><rb>給</rb><rt>たま</rt></ruby>ふ。</s><s><persName corresp="#藤典侍"><ruby><rb>典侍</rb><rt>ないしのすけ</rt></ruby></persName>、<said aloud="true" who="#藤典侍">「<note>〔帝カラ〕</note><q>『御返かならず、<ruby><rb>疾</rb><rt>と</rt></ruby>く<ruby><rb>賜</rb><rt>たま</rt></ruby>はりて』</q>とこそ侍りつれ」</said>と、心もとながり<ruby><rb>居</rb><rt>ゐ</rt></ruby>たるを、<note>〔女君ハ〕</note>げに、なかなか心しもあり<ruby><rb>顔</rb><rt>がほ</rt></ruby>なる、あや</s></p>
+    </body>
+  </text>
+  <sourceDoc>
+    <surface n="22ウ" facs="#S1_024">
+      <line n="1" facs="#L1_024_00">をうちまもりていたるになよ〳〵とことさらひえんなる御その</line>
+      <line n="2" facs="#L1_024_01">匂ひはかりうちかほりていとやをらひやうふをしあけて</line>
+      <line n="3" facs="#L1_024_02">いらせ給をおほしよらす宮のかへらせたまふかとおほせはいとや</line>
+      <line n="4" facs="#L1_024_03">はらかにおきあかり給をやかてよりてとらへさせたまへるにいと</line>
+      <line n="5" facs="#L1_024_04">あさましとは世のつねなりかけにつきたるやうなる内のお</line>
+      <line n="6" facs="#L1_024_05">とゝなとこゝにてはかゝるへきやうなし人はたれかはまかふへく</line>
+      <line n="7" facs="#L1_024_06">もあらぬ御けはひなるになか〳〵しぬる心ちしてものも</line>
+      <line n="8" facs="#L1_024_07">おほえすかきくらさるゝ心まとひのなかにもあないみし内の</line>
+      <line n="9" facs="#L1_024_08">おとゝのきくおほさんことよといふとおほえてあさましう</line>
+      <line n="10" facs="#L1_024_09">あやしと御覧しおほさん事いとおほしてあせになりて水の</line>
+      <line n="11" facs="#L1_024_10">やうにわなゝきたる気色我も中〳〵なる御こゝろまとひを</line>
+      <line n="12" facs="#L1_024_11">しつめさせ給程にみに物もいはれさせ給はすとはかり</line>
+    </surface>
+    <surface n="23オ" facs="#S1_024">
+      <line n="1" facs="#L1_024_12">おほししつめてあな心うこはいとかうものおほししるましき程</line>
+      <line n="2" facs="#L1_024_13">かはうきわれからはかくこそちこになりかへりたまふ人もあり</line>
+      <line n="3" facs="#L1_024_14">けれなといとはつかしけにあはめさせ給もなに事もきゝわ</line>
+      <line n="4" facs="#L1_024_15">かれす人のきゝおもはんさまもうち思ひつゝけられすいか</line>
+      <line n="5" facs="#L1_024_16">さまにしてきえもいりなはやとひたふるにとりもあへす泪に</line>
+      <line n="6" facs="#L1_024_17">しつむさまのあまり世にしらすめつらかなるにしはしこしら</line>
+      <line n="7" facs="#L1_024_18">へて心をのとめさせんとおほしめせはあなかちにさまあし</line>
+      <line n="8" facs="#L1_024_19">うももてなさせたまはてまことに我身思ひしられ心う</line>
+      <line n="9" facs="#L1_024_20">くわか〳〵しき御心かなむかしよりおもふ心をむなしうない</line>
+      <line n="10" facs="#L1_024_21">て年ころをへて思ひわたるさまこおとゝしたしかるへき人といふ</line>
+      <line n="11" facs="#L1_024_22">なかにもおさなくよりわきてしたしうならひ思ひて御こと</line>
+      <line n="12" facs="#L1_024_23">をかきりなくおもひけるまゝになからんのちかならすたつね</line>
+    </surface>
+    <surface n="23ウ" facs="#S1_025">
+      <line n="1" facs="#L1_025_00">しりきこえよと心くるしかりけるむすめとものあまたあり</line>
+      <line n="2" facs="#L1_025_01">けるをはさもいはすたゝ御ことをのみいみしうおり〳〵の事</line>
+      <line n="3" facs="#L1_025_02">もきこえいて恋しきむかしのかたみとも思ひてわたる</line>
+      <line n="4" facs="#L1_025_03">たひことにせうそこきこゆれおと◦(こ)も女もひとことうちいつる</line>
+      <line n="5" facs="#L1_025_04">きゝすこされぬ物とならひにたるをいとうたてある御心とき</line>
+      <line n="6" facs="#L1_025_05">めきの中〳〵ものおしへかほなるやうにきゝいれたまはぬか</line>
+      <line n="7" facs="#L1_025_06">心うさにまかてなはまいていかてかはおもふさまにさたまり</line>
+      <line n="8" facs="#L1_025_07">給なはつゆのすきまも世にものしたまはしをさても心を</line>
+      <line n="9" facs="#L1_025_08">かはすかたにこそひまなきせきもりよりたえすことの葉</line>
+      <line n="10" facs="#L1_025_09">をかよふ道にもありけめ身のおほえかたはしにいみしくくん</line>
+      <line n="11" facs="#L1_025_10">しひけせられてかくてものしたまふほとむかしよりの心のう</line>
+      <line n="12" facs="#L1_025_11">ちをあはれとも心さしともきこえしらせんとてこなたにわたりまい</line>
+    </surface>
+    <surface n="24オ" facs="#S1_025">
+      <line n="1" facs="#L1_025_12">り給ときゝてよきひまなゝりとうちしのひまいりきつるをい</line>
+      <line n="2" facs="#L1_025_13">とうくもおちまとひたまへるかなことはりなれと又いとかは</line>
+      <line n="3" facs="#L1_025_14">かりにはなとてか契とをくものし給と見てしかは世のゆるし</line>
+      <line n="4" facs="#L1_025_15">あるましきいましものこりなくなさけなき心を見えたてま</line>
+      <line n="5" facs="#L1_025_16">つらんとは思ひもよらぬものをいかにひたふるなる人のもてなしに</line>
+      <line n="6" facs="#L1_025_17">思ひならひ給にける御こゝろときめきこそ中〳〵あさけれよし心</line>
+      <line n="7" facs="#L1_025_18">みたまへけにや御心よりほかに見えたてまつりけるとたゝ心をしつ</line>
+      <line n="8" facs="#L1_025_19">めてきこえんことをよくきゝたまひてけにあはれとも又</line>
+      <line n="9" facs="#L1_025_20">にくしともひとことこたへたまへたゝ人や人の心ゆるさぬふるまひ</line>
+      <line n="10" facs="#L1_025_21">をもをしたつらんいとかくところせき身は人のすゝみまい</line>
+      <line n="11" facs="#L1_025_22">りもしはのほりなとするをまちかけつゝのみ見る物となら</line>
+      <line n="12" facs="#L1_025_23">ひにたれは御心ゆるされぬみたれはよもせしとよとい</line>
+    </surface>
+    <surface n="24ウ" facs="#S1_026">
+      <line n="1" facs="#L1_026_00">とのとやかにはつかしけになさけなきみたれはせさせ給は</line>
+      <line n="2" facs="#L1_026_01">ぬにすこしつゝいきいつる心地するにしもあなあさましよ</line>
+      <line n="3" facs="#L1_026_02">ろつにの給ふにいかにもわかうこくへくもあらぬにおほしわつ</line>
+      <line n="4" facs="#L1_026_03">らひついに宮のかまへ給ことのさまやなとかくてはまた内の</line>
+      <line n="5" facs="#L1_026_04">おとゝにいかなる事をいひきかせ給らんとすらんなにしや</line>
+      <line n="6" facs="#L1_026_05">むことなきもといをみなから我はこよなきおとりさまにて</line>
+      <line n="7" facs="#L1_026_06">ましらんかたをこそすへてあるましきことにもあなかちにも</line>
+      <line n="8" facs="#L1_026_07">かけはなれつゝうらみしるれそれよりほかにつゆもをこた</line>
+      <line n="9" facs="#L1_026_08">りありてきゝうとまれんなおほかたにとりてもあるまし</line>
+      <line n="10" facs="#L1_026_09">きことなりしにわか心にもあらすもてなされにしもしほの</line>
+      <line n="11" facs="#L1_026_10">けふりはいのちをかきるまておほえしをまいてこのきはゝいさゝ</line>
+      <line n="12" facs="#L1_026_11">かのまよひこそありけれときこえんはつかしさをおもふに</line>
+    </surface>
+    <surface n="25オ" facs="#S1_026">
+      <line n="1" facs="#L1_026_12">なをきえぬわひしくてあすまてありときこえすもかな</line>
+      <line n="2" facs="#L1_026_13">とそ思ひまとはるゝやいよ〳〵なこめこしらへさせ給もみゝに</line>
+      <line n="3" facs="#L1_026_14">もいらすおそろしくいみしくゆゝしくおほゆれとかくの◦(み)</line>
+      <line n="4" facs="#L1_026_15">しつみいるをもけにあないとをしといひよりてひきはなつへき</line>
+      <line n="5" facs="#L1_026_16">人もなし我ともなる人はさしはなれてものゝおほえさりつる</line>
+      <line n="6" facs="#L1_026_17">まゝにせんしの君のからきぬの袖はかりをひかへたりつるも</line>
+      <line n="7" facs="#L1_026_18">いとかたはらいたかりけれは心くるしくいとをしくおもふ〳〵ぬき</line>
+      <line n="8" facs="#L1_026_19">やりてみ木丁のうしろにいさりのきにたりせんかたなけ</line>
+      <line n="9" facs="#L1_026_20">れは内のおとゝにいひきかせ給はんことはたゝおなし事なれと</line>
+      <line n="10" facs="#L1_026_21">わか心のとはんにたに心きよくそこの光をかこつかたにもとお</line>
+      <line n="11" facs="#L1_026_22">もへはかうのたまはするになこやかに御こたへをも申てたゝとく</line>
+      <line n="12" facs="#L1_026_23">たちはなれなんとせめて心をしつめなみたをとゝめても</line>
+    </surface>
+    <surface n="25ウ" facs="#S1_027">
+      <line n="1" facs="#L1_027_00">きこえいてんことのはもなくくちをしうきえはてにたる</line>
+      <line n="2" facs="#L1_027_01">心地するをあなかちに思ひおとしていとよくおもひもあへぬ</line>
+      <line n="3" facs="#L1_027_02">さまならていとよくうけたまはりなんむかし人め心うくいふ</line>
+      <line n="4" facs="#L1_027_03">かひなきさまにおほしよらせ給けるはかすならぬ身をこと</line>
+      <line n="5" facs="#L1_027_04">はりに思ひたまへしるにみたり心ちもくらさるゝやうにてえ</line>
+      <line n="6" facs="#L1_027_05">こそけたまはりわくましう侍れといみしうすくよかに</line>
+      <line n="7" facs="#L1_027_06">いひなさんとなにのなさけもつけすえもつゝけやらすかこと</line>
+      <line n="8" facs="#L1_027_07">かましけなるけはひのいとゝらうたくうつくしう心にのみし</line>
+      <line n="9" facs="#L1_027_08">みまさりておほさるれとまことにたゝかくゆくてになさけな</line>
+      <line n="10" facs="#L1_027_09">くあなかちにおしたちてもかはかりおもひまとふにてはうし</line>
+      <line n="11" facs="#L1_027_10">つらしと思ひいりてやかていまはまいらすなりなはかろらかに</line>
+      <line n="12" facs="#L1_027_11">せめてたつねよるへきにもあらぬにいますこしわひしさのみこ</line>
+    </surface>
+    <surface n="26オ" facs="#S1_027">
+      <line n="1" facs="#L1_027_12">そまさらめなにのかひあるへきにもあらす内侍のかみさふらふおろ</line>
+      <line n="2" facs="#L1_027_13">かなるへくもあらさめる心さしとちにてたゝすまいりぬへかめる</line>
+      <line n="3" facs="#L1_027_14">を此たひいみしき御なさけをみえなはかゝりける物をとおも</line>
+      <line n="4" facs="#L1_027_15">ひしりなはいとかうのみも思ひまとはしけに人の程かた〳〵にい</line>
+      <line n="5" facs="#L1_027_16">とやんことなし又ゆつるかたなくうしろめたさにたちそひかく</line>
+      <line n="6" facs="#L1_027_17">まてもたちいてためるを我ありつきたるかたにたにあらすかたかゝ</line>
+      <line n="7" facs="#L1_027_18">るおほそうのゆくてけに思ひまとひたるさまいとことはりに心</line>
+      <line n="8" facs="#L1_027_19">くるしきをうしつらしと思ひはてられては一時の心地こそゆく</line>
+      <line n="9" facs="#L1_027_20">ともなからへての身のなけきはまさるつまとこそならめいかゝは</line>
+      <line n="10" facs="#L1_027_21">せむいふかひなしと思ひなるへき気しきにもあらさめりそも</line>
+      <line n="11" facs="#L1_027_22">ことはりこのせをいみしうなさけある物とたに思ひしられなは</line>
+      <line n="12" facs="#L1_027_23">いつも〳〵をのつからかくわりなからぬはをもありなんなとかた〳〵</line>
+    </surface>
+    <surface n="26ウ" facs="#S1_028">
+      <line n="1" facs="#L1_028_00">おほししのひていとやはらかになまめかしくもてなさせ給ひて</line>
+      <line n="2" facs="#L1_028_01">あなかちになこめてたゝうちそひふい給てわさとならねとこ</line>
+      <line n="3" facs="#L1_028_02">ろもはかりはひきかはさせ給たるにいみしう心つようひきくゝ</line>
+      <line n="4" facs="#L1_028_03">まれたるひとへのをきをひきほころはされたるたえまよりほの</line>
+      <line n="5" facs="#L1_028_04">かなる身なりなとつふ〳〵とまろにうつくしうおほえてかはか</line>
+      <line n="6" facs="#L1_028_05">りもちかきけはひありさまはたちはなれ見しほかけにこよ</line>
+      <line n="7" facs="#L1_028_06">なうたちまさりていひしらすなつかしうらうたうそある</line>
+      <line n="8" facs="#L1_028_07">やさるはいさゝかひきつくろひ世のつねなるありさまにて御覧せ</line>
+      <line n="9" facs="#L1_028_08">られんとはおほえすいかならんうきけしきも御覧せられてう</line>
+      <line n="10" facs="#L1_028_09">とましとおほしのかれたちはなれたてまつりてしかなとの</line>
+      <line n="11" facs="#L1_028_10">みおほえたまへと人からのかきりなくのみなりおきにけれは</line>
+      <line n="12" facs="#L1_028_11">何の情もなくひたふるに思ひわひたるしもたとへん物なきまゝにあな</line>
+    </surface>
+    <surface n="27オ" facs="#S1_028">
+      <line n="1" facs="#L1_028_12">いみしこれを心とけてみなれうちかたらひあかしくらしけん</line>
+      <line n="2" facs="#L1_028_13">人けにいかはかりの心地しけんこれもあるましひんなしと</line>
+      <line n="3" facs="#L1_028_14">世にもいひそしり人もそねみいはゝくにのくらゐを捨てた</line>
+      <line n="4" facs="#L1_028_15">た心のとかに心をゆかせておきふし契かたらひてあらんにます</line>
+      <line n="5" facs="#L1_028_16">うれしさありなんやとのみおほしめさるゝまゝに我もなみた</line>
+      <line n="6" facs="#L1_028_17">をえとゝめさせ給はすかきくらされ給て源さい将中将</line>
+      <line n="7" facs="#L1_028_18">のひはのねの事そうしいてたりし秌の夕よりいとわさとな</line>
+      <line n="8" facs="#L1_028_19">りにし心をやかて入道おとゝのきゝいれすこおとゝにゆるしは</line>
+      <line n="9" facs="#L1_028_20">なちてしをとしころねたうもくちをしくも心にかゝりて</line>
+      <line n="10" facs="#L1_028_21">わするゝ時なかりしにおとゝなくなりていまたにさるかたつけて</line>
+      <line n="11" facs="#L1_028_22">あさくもてなさしと思ひよりないしのかみにと心さしゝにあ</line>
+      <line n="12" facs="#L1_028_23">なかちにかけはなれ人にゆつりのかれ給にしをいみしう</line>
+    </surface>
+    <surface n="27ウ" facs="#S1_029">
+      <line n="1" facs="#L1_029_00">うらめしとは思ひなからくさのゆかりことよせてをのつからお</line>
+      <line n="2" facs="#L1_029_01">もふ心のかたはしをもきこえしらする風のまきれもやある</line>
+      <line n="3" facs="#L1_029_02">とにけなからぬことにおもひなしてもしや〳〵とほのめきわ</line>
+      <line n="4" facs="#L1_029_03">たるにことのほかなる気しきに思ひわひ宮にあなかちに</line>
+      <line n="5" facs="#L1_029_04">申て見しほかけよりたへかたきおもひまさりてこの日ころは</line>
+      <line n="6" facs="#L1_029_05">また人を見よになからへむともおほえすほれ〳〵しうれいな</line>
+      <line n="7" facs="#L1_029_06">らぬよしはをのつからきゝたまふらんたれゆへにもあらぬ</line>
+      <line n="8" facs="#L1_029_07">をつゆはかりもあはれとおほししる気色もなきかうく</line>
+      <line n="9" facs="#L1_029_08">あさましきことゝなく〳〵のたまはする御気しきのあはれけ</line>
+      <line n="10" facs="#L1_029_09">になまめかせ給へることはいとけたかく物ふかけれとつゆのこと</line>
+      <line n="11" facs="#L1_029_10">はりもしられすきにし御かけもいとをしくいとかくあは</line>
+      <line n="12" facs="#L1_029_11">つけくてかはかりも御らんせらるゝいとよにためしない心ち</line>
+    </surface>
+    <surface n="28オ" facs="#S1_029">
+      <line n="1" facs="#L1_029_12">するにこち〳〵のくもりなさはしらすかはかりもおはし</line>
+      <line n="2" facs="#L1_029_13">ますはやかてなかれてのぬれ衣となりなんする事とお</line>
+      <line n="3" facs="#L1_029_14">もふになへての世の人きゝなとまてもたゝいまはおほえす</line>
+      <line n="4" facs="#L1_029_15">内のおとゝにあなおもはすとうちきゝつけられたらんは</line>
+      <line n="5" facs="#L1_029_16">つかしさくるしさに丁のうちに人のけはひはしきかしかゝ</line>
+      <line n="6" facs="#L1_029_17">りける御たはかりことを思ひもよらすいみしうの給ともま</line>
+      <line n="7" facs="#L1_029_18">いらすこそあるへかりけれと我心のくやしうねたきにこゑ</line>
+      <line n="8" facs="#L1_029_19">もたてすはかりの心地するをさりともおほししりなんをかは</line>
+      <line n="9" facs="#L1_029_20">かりにてはいみしうともわか心なるへことをわりなくしのひつゝ</line>
+      <line n="10" facs="#L1_029_21">かはかりなさけあるもてなしをいよ〳〵いみしとおほした</line>
+      <line n="11" facs="#L1_029_22">めれはすへてあいなくいみしともあはれありなさけありとおほ</line>
+      <line n="12" facs="#L1_029_23">さるへきにもあらさめりさりとならはひたふるに我心をやら</line>
+    </surface>
+    <surface n="28ウ" facs="#S1_030">
+      <line n="1" facs="#L1_030_00">むにまことはなにのつゝましかるへきそとあらたゝせ給にやう</line>
+      <line n="2" facs="#L1_030_01">〳〵いきいてつるいのちたえぬる心地して此ころのしたりや</line>
+      <line n="3" facs="#L1_030_02">なきの風にみたるゝやうにてさすかにいとしうねくて</line>
+      <line n="4" facs="#L1_030_03">なひくへくもあらすめつらかにあさましとまことにねた</line>
+      <line n="5" facs="#L1_030_04">くおほさるゝにからうして思ひしらぬには侍らぬにむかし</line>
+      <line n="6" facs="#L1_030_05">なからの身ならましかはかはかりもおもひかけぬに御らんせら</line>
+      <line n="7" facs="#L1_030_06">れましやとおもひ侍なみたはかりのとめかたきにせかれ侍</line>
+      <line n="8" facs="#L1_030_07">程なさも心うくいかはかりのいわ木ならはかう思ひしりき</line>
+      <line n="9" facs="#L1_030_08">こえさせぬやうはとなくさめいてたることのはにいみし</line>
+      <line n="10" facs="#L1_030_09">う心くるしくおほしなられてさたにおほししらはそれに</line>
+      <line n="11" facs="#L1_030_10">かへつる命にてしれ〳〵しき名をもなかしつへしやとうち</line>
+      <line n="12" facs="#L1_030_11">ゆるへさせ給にわか心をもあなかちにこしらへてつきせすうらみ</line>
+    </surface>
+    <surface n="29オ" facs="#S1_030">
+      <line n="1" facs="#L1_030_12">つゝけさせたまふ御こたへなともいひいてたるいみしくまたし</line>
+      <line n="2" facs="#L1_030_13">らすらうたくおほしめさるゝにのちせの山をたのみ契か</line>
+      <line n="3" facs="#L1_030_14">たらはせ給つゝいとかく人のゆくりなくときゝおとろくま</line>
+      <line n="4" facs="#L1_030_15">しく御心をもとめてさはれ世にあるましきことゝそしり</line>
+      <line n="5" facs="#L1_030_16">ふかく内のおとゝもひんなけに思ひたらはかう所をからす心や</line>
+      <line n="6" facs="#L1_030_17">すきさまにて又人をもならへすはおきふし見なれんにます</line>
+      <line n="7" facs="#L1_030_18">事はあらしとなん思ひなりにたるこれにこり給とて内なと</line>
+      <line n="8" facs="#L1_030_19">にいる事かたくなり給たう(ら)はたゝことしのうちに此くらゐ</line>
+      <line n="9" facs="#L1_030_20">をも捨てやえたつ山のなかをわけてもかならすおもふほいかな</line>
+      <line n="10" facs="#L1_030_21">ひてなんやむへきいみしくおもふさまにさたまりはて給ぬと</line>
+      <line n="11" facs="#L1_030_22">もそれをさてきくへきにもあらす人のみきかんところ</line>
+      <line n="12" facs="#L1_030_23">なともよろしくたとるへきわさにもあらさりとすへて</line>
+    </surface>
+    <surface n="29ウ" facs="#S1_031">
+      <line n="1" facs="#L1_031_00">うつし心もあるましそれはわれも人もいたつらになるへかり</line>
+      <line n="2" facs="#L1_031_01">ける事のさまかなとなんおほゆるといひしらぬことゝもをの</line>
+      <line n="3" facs="#L1_031_02">たまはするほとにはるの夜ははかなくあけぬらんかしとおほ</line>
+      <line n="4" facs="#L1_031_03">ゆるに人いかに思ひ侍らんかはかりはいつも〳〵あなたにていと</line>
+      <line n="5" facs="#L1_031_04">よくきこえさせ侍ぬへきをといひいつるをまことにいと思ひ</line>
+      <line n="6" facs="#L1_031_05">いりけるもすこしはけにことはりなれはいとようこそあまり</line>
+      <line n="7" facs="#L1_031_06">心やすき御もし(本ノマゝ)つかひなれかはかりいみしくしたかひきこえ</line>
+      <line n="8" facs="#L1_031_07">たる心のしれ〳〵しさをおほししらぬ物ならはとよろつに</line>
+      <line n="9" facs="#L1_031_08">おそろしけにちかいきかせ給つゝこよひは中宮のほらせ給</line>
+      <line n="10" facs="#L1_031_09">へき夜なるに人もいかにあやしとたつねおもふらんわか御身</line>
+      <line n="11" facs="#L1_031_10">のまきれかたく所せくなりそめ給けんもこの人ゆへはくやし</line>
+      <line n="12" facs="#L1_031_11">くもいとはしくもおほしなられさせ給つゝあすはあふせとた</line>
+    </surface>
+    <surface n="30オ" facs="#S1_031">
+      <line n="1" facs="#L1_031_12">のむへくもあらさらめる人の気しきにたえわかなさけは</line>
+      <line n="2" facs="#L1_031_13">かりをつくししらせ給さりともおもひしらすはあらしかしと</line>
+      <line n="3" facs="#L1_031_14">おほしめすしかのうらに御いのちをかけしくたちいてさせ</line>
+      <line n="4" facs="#L1_031_15">給へきうらもなし</line>
+      <line n="5" facs="#L1_031_16">のちにまたなかれあふせのたのますは泪のあはときえぬ</line>
+      <line n="6" facs="#L1_031_17">へき身をまことにかきくらさせたまへる御気しきの心ふかく</line>
+      <line n="7" facs="#L1_031_18">なまめかせたまへる御さまのいとなへてならすえんにかきりなく</line>
+      <line n="8" facs="#L1_031_19">そおはしますやたちのかせたふへきなめりとみえたまふに</line>
+      <line n="9" facs="#L1_031_20">いまそうつし心いてくる心地する</line>
+      <line n="10" facs="#L1_031_21">泪のみなかれあふせはいつとてもうきにうきそふ名を</line>
+      <line n="11" facs="#L1_031_22">やなかさんといみしくうちなけきたるけはひの身にしむ</line>
+      <line n="12" facs="#L1_031_23">はかりおほさるゝにわかれ出させ給へきかたもなく内のおとゝに</line>
+    </surface>
+    <surface n="30ウ" facs="#S1_032">
+      <line n="1" facs="#L1_032_00">なひきはてなはいみしくしれてすかされし人ありきとたに</line>
+      <line n="2" facs="#L1_032_01">おほしいてし物をとうらみさせ給にわかおほきみのといらへ</line>
+      <line n="3" facs="#L1_032_02">きこえさせて内のおとゝのおもかけはたゝいまもこのわたりに</line>
+      <line n="4" facs="#L1_032_03">たちそひて見ん心ちのみしてそらおそろしくむつかしく</line>
+      <line n="5" facs="#L1_032_04">思ひやる心はゆめにもや見ゆらんとおもふさへそわひしきや返ゝ</line>
+      <line n="6" facs="#L1_032_05">あすのくれをたゝかやうにとのたまはせもやらすたゝあふきは</line>
+      <line n="7" facs="#L1_032_06">かりをかた見にとらせ給てゆるさせ給ふほといへは世のつね也</line>
+      <line n="8" facs="#L1_032_07">かへり給はんを見てこそとてとみにものかせ給はねとたゝのか</line>
+      <line n="9" facs="#L1_032_08">れいつるうれしさにまた心地もまとふはかりおほえていまたに</line>
+      <line n="10" facs="#L1_032_09">とくこのうきせをはなれなんとおほせはいとやをらいて給にや</line>
+      <line n="11" facs="#L1_032_10">かてたちそひて見をくらせ給へは二まはかりへたてゝそ</line>
+      <line n="12" facs="#L1_032_11">御ともの人〳〵おの〳〵うちふしつゝありあけの月のあけかたになり</line>
+    </surface>
+    <surface n="31オ" facs="#S1_032">
+      <line n="1" facs="#L1_032_12">にけるかすみにもさはらすさやかにさし入たるかけにうちたる御</line>
+      <line n="2" facs="#L1_032_13">そをうへにきたまひたるにひまなくかゝれるかみのつやもひと</line>
+      <line n="3" facs="#L1_032_14">へにかゝやきあいたる御かしらつきやうたいあふきさしかくし</line>
+      <line n="4" facs="#L1_032_15">たまへるさまなとたゝかきませのよろしきたに色こきうちめに</line>
+      <line n="5" facs="#L1_032_16">はもてはやさるゝ月かけはおかしう見ゆるをまいてあまりゆゝし</line>
+      <line n="6" facs="#L1_032_17">くこの世の物とそみえぬやよき程にいさりいて給ぬるをかけ</line>
+      <line n="7" facs="#L1_032_18">のかたにひきとゝめさせたまひてもなをいみしのわさやと御</line>
+      <line n="8" facs="#L1_032_19">泪をつくさせ給つゝ</line>
+      <line n="9" facs="#L1_032_20">雲のうへにすみはつましき月を見て心のそらになり</line>
+      <line n="10" facs="#L1_032_21">はつる哉御ともの人〳〵のきくらんほともいとわりなくくる</line>
+      <line n="11" facs="#L1_032_22">しきにきこえさせんかたなけれとたゝとくのかれいてな</line>
+      <line n="12" facs="#L1_032_23">んとおほすに心をのへて</line>
+    </surface>
+    <surface n="31ウ" facs="#S1_033">
+      <line n="1" facs="#L1_033_00">雲ゐにはおよはさりける身をしれはしはしもすむに</line>
+      <line n="2" facs="#L1_033_01">かけそまはゆきいひもはてぬやうにてせめてすへりい</line>
+      <line n="3" facs="#L1_033_02">て給ぬるなこりとはかり見をくらせ給てなとておこかまし</line>
+      <line n="4" facs="#L1_033_03">くかゝるあふせはかたくこそあらめあなかちに心くるしさを見し</line>
+      <line n="5" facs="#L1_033_04">りつるそやとくやしくいみしくおほさるゝに人めくるしからすは</line>
+      <line n="6" facs="#L1_033_05">やかてたちつゝきぬはかりの御心ちそせさせ給せんしの君はい</line>
+      <line n="7" facs="#L1_033_06">とをしく心くるしかりつる御気色のいみしくあはれにてえゆ</line>
+      <line n="8" facs="#L1_033_07">きもはなれすこのわたりにさふらひ給けるをおこさせ給て</line>
+      <line n="9" facs="#L1_033_08">御ともにいておはします兵衛内侍はかりにてかへらせ給ていと</line>
+      <line n="10" facs="#L1_033_09">みそかによるのおとゝにいらせ給ぬれとつゆまとろまれさせ給</line>
+      <line n="11" facs="#L1_033_10">はすなへてならぬ匂ひはかりは御そにいとふかくうつりにけるを</line>
+      <line n="12" facs="#L1_033_11">なこりにていひしらすなつかしくあはれなりつるけはひ有</line>
+    </surface>
+    <surface n="32オ" facs="#S1_033">
+      <line n="1" facs="#L1_033_12">さまのたゝ御身にそひたるやうにてさてもあさましう心</line>
+      <line n="2" facs="#L1_033_13">つよかりつる人のこゝろかなさはかり思にてはのちのあふせよ</line>
+      <line n="3" facs="#L1_033_14">にあらせし物をなとしつるおこかましさそとおほせすかい</line>
+      <line n="4" facs="#L1_033_15">みしくねたきに恋しさとりもあへすかくのみおほえはいかて</line>
+      <line n="5" facs="#L1_033_16">なからへやるへきにかと泪にうきてあかさせ給つ女はとう花殿</line>
+      <line n="6" facs="#L1_033_17">に返給てかんの君の御かたにうちふし給ておそろしからん</line>
+      <line n="7" facs="#L1_033_18">ゆめのさめたらん心ちしていまもうつゝともおほえすそあさま</line>
+      <line n="8" facs="#L1_033_19">しきやかゝるたよりにことよせてまつまいりたるさまに世の</line>
+      <line n="9" facs="#L1_033_20">人きゝ思ひいはんうくあはつけう心うきをおやはらからもむ</line>
+      <line n="10" facs="#L1_033_21">かしもいまもかゝる名をのみ色をかへつゝなかすよとうちきゝ</line>
+      <line n="11" facs="#L1_033_22">おほさん御心ともをはしめわか心のうちこそありかたくのかれぬる</line>
+      <line n="12" facs="#L1_033_23">そかしとおもへかの御かたさまよりいひなかされんすへきかたあらし</line>
+    </surface>
+    <surface n="32ウ" facs="#S1_034">
+      <line n="1" facs="#L1_034_00">をなにのとかをもけちてもちいおほしたりしなき御かけもい</line>
+      <line n="2" facs="#L1_034_01">とをしくちかきほとさすかにみたくしけくなりまさりて</line>
+      <line n="3" facs="#L1_034_02">きゝなけかれん程のいにしへのうかりしふし〳〵にもこれはさし</line>
+      <line n="4" facs="#L1_034_03">まわりてかた〳〵おもふになのめならぬおほかたの世のありさまをは</line>
+      <line n="5" facs="#L1_034_04">思ひもよらすいみしかりつる心地のまとひのなかにもまつあ</line>
+      <line n="6" facs="#L1_034_05">ないみし内のおとゝいかにきゝおほさんとうちおほゆことのみ</line>
+      <line n="7" facs="#L1_034_06">さきにたちつるもいまおもふそあやしきむかしより世を</line>
+      <line n="8" facs="#L1_034_07">もうきものと思ひしりなけかしきもたれゆへにもあらすいみ</line>
+      <line n="9" facs="#L1_034_08">しう心つくしにもの思ひわひさせんとあやにくにむすひお</line>
+      <line n="10" facs="#L1_034_09">きけんつらさもうとましからぬにもあらすいまとなりて</line>
+      <line n="11" facs="#L1_034_10">はたいとやんことなくさはかりおそろしきさまにさたまり給</line>
+      <line n="12" facs="#L1_034_11">たるをわれはなにのたのもしけある身のきわにてもあらて今さ</line>
+    </surface>
+    <surface n="33オ" facs="#S1_034">
+      <line n="1" facs="#L1_034_12">らになひきよりうしともつらしともさたならぬかたのうら</line>
+      <line n="2" facs="#L1_034_13">みをさへそへて思ひつくさせんとむすひおきける身の契と</line>
+      <line n="3" facs="#L1_034_14">ならはおほかたになさけ〳〵しういひかはしたのみをかくるかた</line>
+      <line n="4" facs="#L1_034_15">は有ともまことにはうちとけしとふかうおもひしみし心なからも</line>
+      <line n="5" facs="#L1_034_16">心つよくのみ思ひはなるゝ事のみおもひしかともそれはたゝなる</line>
+      <line n="6" facs="#L1_034_17">時の心のすさひにてこそありけれかゝることのふしにはよろつを</line>
+      <line n="7" facs="#L1_034_18">けちてたゝかの人のことこそおそろしうもつゝましうもな</line>
+      <line n="8" facs="#L1_034_19">のめならすおほえつるはおほろけならすしみにける心にこそ</line>
+      <line n="9" facs="#L1_034_20">とおもひしらるゝにさへなそいとさしもありけるもかゝる人の</line>
+      <line n="10" facs="#L1_034_21">御心かまへ名をなかすへきもたゝかの人の御ゆかりそかしとい</line>
+      <line n="11" facs="#L1_034_22">とうとましさはまさる物からおもふも物の心地していかにの</line>
+      <line n="12" facs="#L1_034_23">給はんとすらんいかにこたへやらんとはさしましりつゝおほゆる</line>
+    </surface>
+    <surface n="33ウ" facs="#S1_035">
+      <line n="1" facs="#L1_035_00">につけてもまいてなに事にみたれをしたち侍心地のあら</line>
+      <line n="2" facs="#L1_035_01">ましいとゝいかにおき所なくわひしくたれにもめを見あはせ</line>
+      <line n="3" facs="#L1_035_02">すいかはかりなる心地せましいみしき名はたつとも心のうちには</line>
+      <line n="4" facs="#L1_035_03">たゝすの神にもさりともとおもふに心なくさむもいとはかな</line>
+      <line n="5" facs="#L1_035_04">く思さも人にゝすうかりける身のありさまかなとむかしより</line>
+      <line n="6" facs="#L1_035_05">いまをかきくらしあけぬれとおきあかり給はぬを御気色の</line>
+      <line n="7" facs="#L1_035_06">みしうたえかたけなるをいかなれは◦(と)見たてまつりおとろかれ</line>
+      <line n="8" facs="#L1_035_07">つゝないしのかみもえおきいて給はぬほとに藤内侍のすけ御</line>
+      <line n="9" facs="#L1_035_08">つかひにまいりたりさしはへて侍御せうそこのあるもつねの</line>
+      <line n="10" facs="#L1_035_09">事人はあやめぬをむねうちつふれていとゝのみしつみいら</line>
+      <line n="11" facs="#L1_035_10">れたまふないしのすけ御返かならすとて(く)たまはりてとこそ侍つ</line>
+      <line n="12" facs="#L1_035_11">れと心もとなかりゐたるをけに中〳〵心しもありかほなるあや</line>
+    </surface>
+  </sourceDoc>
+</TEI>
